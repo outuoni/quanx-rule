@@ -1,0 +1,6 @@
+# Muse AI 分流规则（Quantumult X）
+# 仅 Muse AI 网页与 Meta AI App，导入时自选策略（force-policy）
+host-suffix, muse.ai, proxy
+host-suffix, meta.ai, proxy
+host-suffix, metaaiusercontent.com, proxy
+host-suffix, vibes.ai, proxy
