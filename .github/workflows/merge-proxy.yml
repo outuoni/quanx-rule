@@ -1,0 +1,36 @@
+name: Merge Proxy
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge Proxy into Global
+        run: |
+          python3 - <<'PY'
+          gl='filter/split/partG/Global.list'
+          pr='filter/split/partP/Proxy.list'
+          lines=open(gl).read().splitlines()
+          have=set()
+          for l in lines:
+              a=[x.strip() for x in l.split(',')]
+              if len(a)>=2: have.add(a[1].lower())
+          extra=[]
+          for l in open(pr):
+              l=l.strip()
+              if not l or l.startswith('#'): continue
+              a=[x.strip() for x in l.split(',')]
+              if len(a)>=2 and a[1].lower() not in have:
+                  extra.append(l); have.add(a[1].lower())
+          with open(gl,'a') as f:
+              f.write('\n# merged from Proxy\n'+'\n'.join(extra)+'\n')
+          print('added',len(extra))
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add filter/split/partG/Global.list
+          git diff --cached --quiet || git commit -m "Merge Proxy into Global"
+          git push
