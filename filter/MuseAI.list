@@ -1,5 +1,5 @@
-# MuseAI - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+# MuseAI - Quantumult X 分流规则（仅 Muse AI 网页与 Meta AI App，策略引用时 force-policy 自选）
 host-suffix, muse.ai, proxy
 host-suffix, meta.ai, proxy
-host-suffix, meta.com, proxy
-host-suffix, fbcdn.net, proxy
+host-suffix, metaaiusercontent.com, proxy
+host-suffix, vibes.ai, proxy
