@@ -1,4 +1,4 @@
-// 节点纯净度查询（IPPure + ipto）
+// 节点纯净度查询（IPPure + ipto + ipcheck）
 var opts = { policy: $environment.params };
 function get(url) { return $task.fetch({ url: url, opts: opts, timeout: 8000 }); }
 Promise.all([
@@ -8,11 +8,12 @@ Promise.all([
   var a = res[0] || {}, b = res[1] || {};
   var pure = (a.fraudScore != null) ? (100 - a.fraudScore) : "未知";
   var lines = [];
-  lines.push("纯净值: " + pure);
+  lines.push("IPPure纯净值: " + pure + " (风险 " + (a.fraudScore != null ? a.fraudScore : "?") + ")");
   if (a.ip) lines.push("IP: " + a.ip);
   if (a.countryCode || a.city) lines.push("位置: " + [a.countryCode, a.city].filter(Boolean).join(" "));
   if (a.asn || a.asOrganization) lines.push("ASN: " + [a.asn, a.asOrganization].filter(Boolean).join(" "));
-  if (b.type || b.isResidential != null) lines.push("类型: " + (b.isResidential ? "家宽" : (b.type || "机房")));
+  lines.push("ipto类型: " + (b.isResidential ? "家宽" : (b.type || "机房")));
+  if (b.score != null) lines.push("ipto评分: " + b.score);
   var msg = lines.join("</br>");
   $done({ title: "节点纯净度", htmlMessage: '<p style="text-align:center;font-family:-apple-system;font-size:large;font-weight:bold">' + msg + "</p>" });
 });
