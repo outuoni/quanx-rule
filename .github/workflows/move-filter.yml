@@ -1,0 +1,28 @@
+name: Move Filter
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Move filter lists into split folders
+        run: |
+          python3 - <<'PY'
+          import os, glob, shutil
+          for src in glob.glob('filter/*.list'):
+              name=os.path.basename(src)
+              c=name[0].upper()
+              part=c if c.isalnum() else '0'
+              dst=f'filter/split/part{part}'
+              os.makedirs(dst,exist_ok=True)
+              shutil.move(src,f'{dst}/{name}')
+          print('done')
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A filter
+          git diff --cached --quiet || git commit -m "Move filter lists into split folders"
+          git push
