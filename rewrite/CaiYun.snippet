@@ -12,31 +12,31 @@
 #   https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun.qx.adreject.list
 #
 # 脚本本体（远程直引，无需手动放文件）：
-#   https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+#   https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 [rewrite_local]
 
 # ① 自有广告决策服务：splash / native / interstitial 全 type_id 一次性清空 ads
-^https?:\/\/ad\.cyapi\.cn\/v2\/req url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/ad\.cyapi\.cn\/v2\/req url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ② 自有广告埋点上报（省电、去脏日志）
-^https?:\/\/ad\.cyapi\.cn\/v2\/log url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/ad\.cyapi\.cn\/v2\/log url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ③ 第三方聚合广告 SDK：init / setting / get / appList
-^https?:\/\/adx\.yuanqizhiguang\.cn\/sdk\/ad\/(init|setting|get|appList) url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/adx\.yuanqizhiguang\.cn\/sdk\/ad\/(init|setting|get|appList) url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ④ SSP 实时竞价（主域 + 备用域）
-^https?:\/\/api\.yuanqizhiguang\.cn\/ssp\/ad\/list url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
-^https?:\/\/ssp\.yg84\.com\/ssp\/ad\/list url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/api\.yuanqizhiguang\.cn\/ssp\/ad\/list url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
+^https?:\/\/ssp\.yg84\.com\/ssp\/ad\/list url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ⑤ 首页 / 地图页 / 个人页 / 服务页 弹窗与活动位
-^https?:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\/.+\/conditions\/.+ url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\/.+\/conditions\/.+ url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ⑥ 信息流卡片广告位（AD20 / AD21 / AD22 / AD30 / AD31 / AD32）
-^https?:\/\/starplucker\.cyapi\.cn\/v3\/config(\?.*)?$ url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/starplucker\.cyapi\.cn\/v3\/config(\?.*)?$ url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 # ⑦ 首页推广活动卡（guide_svip / invite_svip / identity_tag）
-^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity url script-response-body https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+^https?:\/\/wrapper\.cyapi\.cn\/v1\/activity url script-response-body https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js
 
 [mitm]
 
