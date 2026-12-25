@@ -1,0 +1,53 @@
+name: Mirror Scripts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror scripts
+        run: |
+          mkdir -p scripts
+          urls=(
+            https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/IP_API.js
+            https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/resource-parser.js
+            https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/geo_location.js
+            https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/streaming-ui-check.js
+            https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/traffic-check.js
+            https://raw.githubusercontent.com/I-am-R-E/Functional-Store-Hub/Master/NodeLinkCheck/Script/NodeLinkCheck.js
+            https://raw.githubusercontent.com/chxm1023/Task/main/TieBa/TieBa_signin.js
+            https://raw.githubusercontent.com/getsomecat/Qx/main/Net_Speed.js
+            https://raw.githubusercontent.com/deezertidal/private/main/appsdoor.js
+            https://raw.githubusercontent.com/deezertidal/private/main/bb100.js
+            https://raw.githubusercontent.com/deezertidal/private/main/histoday.js
+            https://raw.githubusercontent.com/deezertidal/private/main/hotoday.js
+            https://raw.githubusercontent.com/deezertidal/private/main/km.js
+            https://raw.githubusercontent.com/deezertidal/private/main/lifeindex.js
+            https://raw.githubusercontent.com/deezertidal/private/main/nm.js
+            https://raw.githubusercontent.com/deezertidal/private/main/oil.js
+            https://raw.githubusercontent.com/deezertidal/private/main/qm.js
+            https://raw.githubusercontent.com/deezertidal/private/main/rates.js
+            https://yfamilys.com/plugin/movie.js
+            https://ddgksf2013.top/scripts/server-info-pure.js
+          )
+          failed=()
+          for url in "${urls[@]}"; do
+            file="scripts/$(basename "$url")"
+            if curl -fL --connect-timeout 15 --max-time 60 -o "$file" "$url"; then
+              echo "OK $url -> $file"
+            else
+              echo "FAILED $url"
+              failed+=("$url")
+              rm -f "$file"
+            fi
+          done
+          echo "Failed count: ${#failed[@]}"
+          for url in "${failed[@]}"; do echo "FAILED $url"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts
+          git diff --cached --quiet || git commit -m "Mirror scripts"
+          git push
