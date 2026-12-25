@@ -1,0 +1,4 @@
+# CETV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, centv.cn, proxy
+host-suffix, centv.net.cn, proxy
+host-suffix, cetv.cn, proxy

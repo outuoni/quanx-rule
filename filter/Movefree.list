@@ -1,0 +1,8 @@
+# Movefree - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, keepmovingwithmovefree.com, proxy
+host-suffix, move-free.net, proxy
+host-suffix, movefree.cn, proxy
+host-suffix, movefreeoffers.com, proxy
+host-suffix, movefreerewards.com, proxy
+host-suffix, movefrees.com, proxy
+host-suffix, schiffvitamins.com, proxy

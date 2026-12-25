@@ -1,0 +1,6 @@
+# UBI - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ubi.com, proxy
+host-suffix, ubisoft-orbit-savegames.s3.amazonaws.com, proxy
+host-suffix, ubisoft-uplay-savegames.s3.amazonaws.com, proxy
+host-suffix, ubisoft.com, proxy
+host-suffix, uplay.com, proxy

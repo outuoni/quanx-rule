@@ -1,0 +1,23 @@
+# KouDaiShiShang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 91ruyu.com, proxy
+host-suffix, bibikan.cn, proxy
+host-suffix, fang.xin, proxy
+host-suffix, fangxin.com, proxy
+host-suffix, geili.cn, proxy
+host-suffix, geilicdn.com, proxy
+host-suffix, kou6ai.cn, proxy
+host-suffix, koudai.cn, proxy
+host-suffix, koudai.com, proxy
+host-suffix, v5.cc, proxy
+host-suffix, vdian.com, proxy
+host-suffix, wdfangyi.com, proxy
+host-suffix, weidian-inc.com, proxy
+host-suffix, weidian.cc, proxy
+host-suffix, weidian.cn, proxy
+host-suffix, weidian.com, proxy
+host-suffix, weidianfans.com, proxy
+host-suffix, xihuan.com.cn, proxy
+host-suffix, youshop01.com, proxy
+host-suffix, youshop02.com, proxy
+host-suffix, youshop03.com, proxy
+host-suffix, youshop04.com, proxy

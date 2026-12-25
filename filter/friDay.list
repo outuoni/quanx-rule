@@ -1,0 +1,3 @@
+# friDay - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, fetnet.net, proxy
+host-suffix, friday.tw, proxy

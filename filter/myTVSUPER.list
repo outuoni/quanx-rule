@@ -1,0 +1,8 @@
+# myTVSUPER - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, mytvsuperlimited.hb.omtrdc.net, proxy
+host, mytvsuperlimited.sc.omtrdc.net, proxy
+host-suffix, mytvsuper.com, proxy
+host-suffix, tvb.com, proxy
+host-keyword, nowtv100, proxy
+host-keyword, rthklive, proxy
+user-agent, mytv*, proxy

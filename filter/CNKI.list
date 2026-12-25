@@ -1,0 +1,18 @@
+# CNKI - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bbf.org.cn, proxy
+host-suffix, bjsbnet.com, proxy
+host-suffix, chndoi.cn, proxy
+host-suffix, chndoi.com, proxy
+host-suffix, chndoi.com.cn, proxy
+host-suffix, chndoi.net, proxy
+host-suffix, chndoi.org, proxy
+host-suffix, cnki.net, proxy
+host-suffix, cnkidoi.cn, proxy
+host-suffix, cnkidoi.com, proxy
+host-suffix, cnkidoi.net, proxy
+host-suffix, cnkidoi.org, proxy
+host-suffix, wuxizazhi.cn, proxy
+host-suffix, wuxizazhi.com, proxy
+host-suffix, wuxizazhi.com.cn, proxy
+host-suffix, wuxizazhi.net, proxy
+host-suffix, wuxizazhi.net.cn, proxy

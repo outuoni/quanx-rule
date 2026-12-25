@@ -1,0 +1,5 @@
+# NGA - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 178.com, proxy
+host-suffix, nga.cn, proxy
+host-suffix, ngabbs.com, proxy
+host-suffix, ngacn.cc, proxy

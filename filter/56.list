@@ -1,0 +1,11 @@
+# 56 - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 56.com, proxy
+host-suffix, 56img.com, proxy
+host-suffix, 56imgs.com, proxy
+host-suffix, icaneasy.com, proxy
+host-suffix, icanvideo.com, proxy
+host-suffix, qf.com.cn, proxy
+host-suffix, qianfan.tv, proxy
+host-suffix, somama.com, proxy
+host-suffix, v-56.com, proxy
+host-suffix, vicovico.com, proxy

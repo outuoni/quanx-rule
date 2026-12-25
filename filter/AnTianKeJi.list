@@ -1,0 +1,12 @@
+# AnTianKeJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, antiy.cn, proxy
+host-suffix, antiy.com, proxy
+host-suffix, antiy.net.cn, proxy
+host-suffix, antiycloud.com, proxy
+host-suffix, avlinsight.com, proxy
+host-suffix, avlsec.com, proxy
+host-suffix, avlyun.cn, proxy
+host-suffix, avlyun.com, proxy
+host-suffix, avlyun.net, proxy
+host-suffix, avlyun.org, proxy
+host-suffix, cloud-backup.com.cn, proxy

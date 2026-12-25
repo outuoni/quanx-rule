@@ -1,0 +1,14 @@
+# RTHK - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, rthklive2-lh.akamaihd.net, proxy
+host, rthkradio1-live.akamaized.net, proxy
+host, rthkradio2-live.akamaized.net, proxy
+host, rthkradio3-live.akamaized.net, proxy
+host, rthkradio4-live.akamaized.net, proxy
+host, rthkradio5-live.akamaized.net, proxy
+host, rthkradiocmgrgb-live.akamaized.net, proxy
+host, rthkradiocnrhk-live.akamaized.net, proxy
+host, rthkradiopth-live.akamaized.net, proxy
+host, rthktv31-live.akamaized.net, proxy
+host, rthktv32-live.akamaized.net, proxy
+host-suffix, rthk.hk, proxy
+host-suffix, rthk.org.hk, proxy

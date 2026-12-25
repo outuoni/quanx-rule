@@ -1,0 +1,4 @@
+# Dandanplay - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, acplay.net, proxy
+host-suffix, dandanplay.com, proxy
+host-suffix, dandanplayer.com, proxy

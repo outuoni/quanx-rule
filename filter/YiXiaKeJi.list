@@ -1,0 +1,15 @@
+# YiXiaKeJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, huangka.com, proxy
+host-suffix, iyuezhang.net, proxy
+host-suffix, miaokan.com, proxy
+host-suffix, miaopai.com, proxy
+host-suffix, vbbobo.com, proxy
+host-suffix, vitamio.net, proxy
+host-suffix, vitamio.org, proxy
+host-suffix, vitamio.tv, proxy
+host-suffix, vplayer.net, proxy
+host-suffix, weishipin.com, proxy
+host-suffix, xiaoka.tv, proxy
+host-suffix, xiaokaxiu.com, proxy
+host-suffix, yixia.com, proxy
+host-suffix, yixiatong.com, proxy

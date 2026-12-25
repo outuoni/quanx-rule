@@ -1,0 +1,8 @@
+# Download - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, qbittorrent.org, proxy
+host-keyword, aria2, proxy
+host-keyword, thunder, proxy
+host-keyword, xlliveud, proxy
+host-keyword, xunlei, proxy
+host-keyword, yunpan, proxy
+url-regex, assets\d+\.xboxlive\.(com|cn), proxy

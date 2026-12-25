@@ -1,0 +1,6 @@
+# XiaoYuanKeJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 10010mx.com, proxy
+host-suffix, 5gimos.com, proxy
+host-suffix, bizport.cn, proxy
+host-suffix, mfexcel.com, proxy
+host-suffix, microfountain.com, proxy

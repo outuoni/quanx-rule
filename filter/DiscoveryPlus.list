@@ -1,0 +1,18 @@
+# DiscoveryPlus - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, discovery-us.conax.cloud, proxy
+host, dplus-northamerica-cloudfront-gcs.prod-vod.h264.io, proxy
+host, dplus-northamerica.media-edge.prod-vod.h264.io, proxy
+host-suffix, disco-api.com, proxy
+host-suffix, discovery.com, proxy
+host-suffix, discoveryplus.co.uk, proxy
+host-suffix, discoveryplus.com, proxy
+host-suffix, discoveryplus.in, proxy
+host-suffix, dnitv.com, proxy
+host-suffix, fwmrm.net, proxy
+host-suffix, getblueshift.com, proxy
+host-suffix, litix.io, proxy
+host-suffix, mobile-collector.newrelic.com, proxy
+host-suffix, uplynk.com, proxy
+host-keyword, discovery.uplynk.com, proxy
+user-agent, DPlus*, proxy
+user-agent, discovery+*, proxy

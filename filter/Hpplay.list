@@ -1,0 +1,6 @@
+# Hpplay - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, hpplay.cn, proxy
+host-suffix, hpplay.com.cn, proxy
+host-suffix, mirrorcast.cn, proxy
+host-suffix, mirrorcast.com.cn, proxy
+host-suffix, mirrorcast.tv, proxy

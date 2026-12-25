@@ -1,0 +1,16 @@
+# MeiZu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, flyme.cn, proxy
+host-suffix, flyme.com, proxy
+host-suffix, flyme.net, proxy
+host-suffix, flymeauto.com, proxy
+host-suffix, lipro.com, proxy
+host-suffix, lipro.net, proxy
+host-suffix, mblu.com, proxy
+host-suffix, meiklife.cn, proxy
+host-suffix, meizu.cn, proxy
+host-suffix, meizu.com, proxy
+host-suffix, meizu.com.hk, proxy
+host-suffix, meizuapi.com, proxy
+host-suffix, mklink.com.cn, proxy
+host-suffix, mzres.com, proxy
+host-suffix, mzssp.cn, proxy

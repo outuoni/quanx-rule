@@ -1,0 +1,20 @@
+# TigerFintech - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ftfast.com, proxy
+host-suffix, iotaskyt.com, proxy
+host-suffix, iotaskyty.com, proxy
+host-suffix, itiger.com, proxy
+host-suffix, itigergrowtha.com, proxy
+host-suffix, itigerup.com, proxy
+host-suffix, laohu8.com, proxy
+host-suffix, play-analytics.com, proxy
+host-suffix, skytigris.cn, proxy
+host-suffix, tbdesk.com, proxy
+host-suffix, tigerbbs.cn, proxy
+host-suffix, tigerbbs.com, proxy
+host-suffix, tigerbrokers.net, proxy
+host-suffix, tigerfintech.com, proxy
+host-suffix, tigertcp.cn, proxy
+host-suffix, tigr.link, proxy
+host-suffix, xiaohu8.com, proxy
+host-suffix, zhijianfengyi.cn, proxy
+host-suffix, zhijianfengyi.com, proxy

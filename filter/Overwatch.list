@@ -1,0 +1,8 @@
+# Overwatch - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+ip-cidr, 185.60.112.157/32, proxy
+ip-cidr, 185.60.114.159/32, proxy
+ip-cidr, 203.66.81.98/32, proxy
+ip-cidr, 211.234.110.1/32, proxy
+ip-cidr, 24.105.30.129/32, proxy
+ip-cidr, 24.105.62.129/32, proxy
+ip-cidr, 54.207.107.12/32, proxy

@@ -1,0 +1,7 @@
+# HaiNanHangKong - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 10044.cn, proxy
+host-suffix, hainanairlines.com, proxy
+host-suffix, hnacargo.com, proxy
+host-suffix, hnair.com, proxy
+host-suffix, hnair.net, proxy
+host-keyword, hnagroup, proxy

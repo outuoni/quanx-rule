@@ -1,0 +1,10 @@
+# Unity - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, multiplay.cn, proxy
+host-suffix, unity.cn, proxy
+host-suffix, unity.com, proxy
+host-suffix, unity3d.com, proxy
+host-suffix, unity3dusercontent.com, proxy
+host-suffix, unitychina.cn, proxy
+host-suffix, unityedu.cn, proxy
+host-suffix, unityedu.com, proxy
+host-suffix, unityedu.com.cn, proxy

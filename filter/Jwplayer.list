@@ -1,0 +1,6 @@
+# Jwplayer - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, jwpcdn.com, proxy
+host-suffix, jwplatform.com, proxy
+host-suffix, jwplayer.com, proxy
+host-suffix, jwpltx.com, proxy
+host-suffix, jwpsrv.com, proxy

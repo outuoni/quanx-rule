@@ -1,0 +1,9 @@
+# NivodTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, biggggg.com, proxy
+host-suffix, mudvod.tv, proxy
+host-suffix, nbys.tv, proxy
+host-suffix, nbys1.tv, proxy
+host-suffix, nbyy.tv, proxy
+host-suffix, newpppp.com, proxy
+host-suffix, vod360.net, proxy
+host-keyword, nivod, proxy

@@ -1,0 +1,18 @@
+# LuDaShi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, birdpaper.cn, proxy
+host-suffix, dualspace.com, proxy
+host-suffix, dualspacetech.com, proxy
+host-suffix, easyclean.fun, proxy
+host-suffix, kejids.cn, proxy
+host-suffix, kejids.com, proxy
+host-suffix, ludan.cn, proxy
+host-suffix, ludashi.cn, proxy
+host-suffix, ludashi.com, proxy
+host-suffix, monidashi.cn, proxy
+host-suffix, monidashi.com.cn, proxy
+host-suffix, superlitetech.com, proxy
+host-suffix, taojike.cn, proxy
+host-suffix, xiaoluerhuo.com, proxy
+host-suffix, xiaoluhaohuo.com, proxy
+host-suffix, xiaoluyouxuan.com, proxy
+host-suffix, youhua.com, proxy

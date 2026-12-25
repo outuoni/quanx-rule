@@ -1,0 +1,27 @@
+# ZhangYue - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, corp3g.cn, proxy
+host-suffix, ireader.com, proxy
+host-suffix, ireader.com.cn, proxy
+host-suffix, ireader.live, proxy
+host-suffix, ireader.mobi, proxy
+host-suffix, ireaderm.com, proxy
+host-suffix, ireaderm.net, proxy
+host-suffix, iremaker.com, proxy
+host-suffix, mgcube.cn, proxy
+host-suffix, palmebook.com, proxy
+host-suffix, palmeread.cn, proxy
+host-suffix, palmeread.com, proxy
+host-suffix, palmestore.cn, proxy
+host-suffix, palmestore.com, proxy
+host-suffix, transmonkey.cn, proxy
+host-suffix, transmonkey.com, proxy
+host-suffix, transmonkey.net, proxy
+host-suffix, z3.cn, proxy
+host-suffix, zhangyue.com, proxy
+host-suffix, zhangyue.net, proxy
+host-suffix, zhangyue01.com, proxy
+host-suffix, zhangyue02.com, proxy
+host-suffix, zhangyue03.com, proxy
+host-suffix, zhi3.com.cn, proxy
+host-suffix, zhi3.net, proxy
+host-suffix, zuoshujiang.com, proxy

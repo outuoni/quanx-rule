@@ -1,0 +1,11 @@
+# Teambition - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, jianliao.com, proxy
+host-suffix, project.ai, proxy
+host-suffix, talk.ai, proxy
+host-suffix, tbapp.com, proxy
+host-suffix, tburl.in, proxy
+host-suffix, teambition.com, proxy
+host-suffix, teambition.io, proxy
+host-suffix, teambition.net, proxy
+host-suffix, teambitionapis.com, proxy
+host-suffix, today.ai, proxy

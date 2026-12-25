@@ -1,0 +1,9 @@
+# Wordpress - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, videopress.com, proxy
+host-suffix, w.org, proxy
+host-suffix, wordpress.com, proxy
+host-suffix, wordpress.org, proxy
+host-suffix, wordpress.tv, proxy
+host-suffix, wp-themes.com, proxy
+host-suffix, wp.com, proxy
+host-suffix, wpvip.com, proxy

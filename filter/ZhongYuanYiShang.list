@@ -1,0 +1,10 @@
+# ZhongYuanYiShang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bjesound.com, proxy
+host-suffix, earlymen.com.cn, proxy
+host-suffix, esound.cn, proxy
+host-suffix, esound.net.cn, proxy
+host-suffix, esound.vip, proxy
+host-suffix, flymodem.cn, proxy
+host-suffix, flymodem.com.cn, proxy
+host-suffix, flymodem.net, proxy
+host-suffix, iotboss.cn, proxy

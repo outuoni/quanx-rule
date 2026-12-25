@@ -1,0 +1,24 @@
+# TVB - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, bcbolt446c5271-a.akamaihd.net, proxy
+host, edge.api.brightcove.com, proxy
+host, tvbtracking.azurewebsites.net, proxy
+host-suffix, bigbigchannel.com.hk, proxy
+host-suffix, bigbigshop.com, proxy
+host-suffix, content.jwplatform.com, proxy
+host-suffix, encoretvb.com, proxy
+host-suffix, mytvsuper.com, proxy
+host-suffix, mytvsuperlimited.hb.omtrdc.net, proxy
+host-suffix, mytvsuperlimited.sc.omtrdc.net, proxy
+host-suffix, tvb.com, proxy
+host-suffix, tvb.com.au, proxy
+host-suffix, tvbanywhere.com, proxy
+host-suffix, tvbanywhere.com.sg, proxy
+host-suffix, tvbc.com.cn, proxy
+host-suffix, tvbeventpower.com.hk, proxy
+host-suffix, tvbusa.com, proxy
+host-suffix, tvbweekly.com, proxy
+host-suffix, tvmedia.net.au, proxy
+host-suffix, videos-f.jwpsrv.com, proxy
+host-suffix, youboranqs01.com, proxy
+user-agent, encoreTVB*, proxy
+user-agent, mytv*, proxy

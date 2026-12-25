@@ -1,0 +1,23 @@
+# CSDN - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, codechina.net, proxy
+host-suffix, csdn.com, proxy
+host-suffix, csdn.net, proxy
+host-suffix, csdn.net.cn, proxy
+host-suffix, csdnimg.cn, proxy
+host-suffix, csto.com, proxy
+host-suffix, datasea.cn, proxy
+host-suffix, gitbook.cn, proxy
+host-suffix, gitchat.cn, proxy
+host-suffix, gitcode.com, proxy
+host-suffix, gitcode.net, proxy
+host-suffix, iteye.com, proxy
+host-suffix, kaifayun.com, proxy
+host-suffix, linuxpower.com.cn, proxy
+host-suffix, powerlinux.com.cn, proxy
+host-suffix, programmer.com.cn, proxy
+host-suffix, programmer.net.cn, proxy
+host-suffix, qualcomm-challenge.com, proxy
+host-suffix, tinymind.cn, proxy
+host-suffix, tinymind.com, proxy
+host-suffix, tinymind.com.cn, proxy
+host-suffix, topcto50.com, proxy

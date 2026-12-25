@@ -1,0 +1,13 @@
+# ZDNS - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, zcmbc.com.cn, proxy
+host-suffix, zdns.cn, proxy
+host-suffix, zdns.net.cn, proxy
+host-suffix, zdns.org.cn, proxy
+host-suffix, zdnscloud.biz, proxy
+host-suffix, zdnscloud.cn, proxy
+host-suffix, zdnscloud.com, proxy
+host-suffix, zdnscloud.com.cn, proxy
+host-suffix, zdnscloud.info, proxy
+host-suffix, zdnscloud.net, proxy
+host-suffix, zdnscloud.net.cn, proxy
+host-suffix, zdnscloud.org.cn, proxy

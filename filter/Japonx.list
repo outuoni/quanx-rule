@@ -1,0 +1,11 @@
+# Japonx - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, japonx.com, proxy
+host-suffix, japonx.net, proxy
+host-suffix, japonx.tv, proxy
+host-suffix, japonx.vip, proxy
+host-suffix, japronx.com, proxy
+host-suffix, japronx.net, proxy
+host-suffix, japronx.tv, proxy
+host-suffix, japronx.vip, proxy
+host-keyword, japonx, proxy
+host-keyword, japronx, proxy

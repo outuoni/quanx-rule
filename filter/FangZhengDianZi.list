@@ -1,0 +1,20 @@
+# FangZhengDianZi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, cloudpress.cn, proxy
+host-suffix, cloudpub.cn, proxy
+host-suffix, fangzhengshufa.com, proxy
+host-suffix, founder.com.cn, proxy
+host-suffix, founderfx.cn, proxy
+host-suffix, founderfx.com.cn, proxy
+host-suffix, founderss.cn, proxy
+host-suffix, foundertype.com, proxy
+host-suffix, fzdzyun.cn, proxy
+host-suffix, fzdzyun.com, proxy
+host-suffix, fzdzyun.com.cn, proxy
+host-suffix, fzyun.cn, proxy
+host-suffix, fzyun.net, proxy
+host-suffix, newaircloud.com, proxy
+host-suffix, study-cloud.cn, proxy
+host-suffix, study-cloud.com, proxy
+host-suffix, w2press.cn, proxy
+host-suffix, wisestcloud.com, proxy
+host-suffix, xiezixiansheng.com, proxy

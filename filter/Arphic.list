@@ -1,0 +1,5 @@
+# Arphic - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, arphic.com, proxy
+host-suffix, arphic.com.cn, proxy
+host-suffix, arphic.com.tw, proxy
+host-suffix, ifontcloud.com, proxy

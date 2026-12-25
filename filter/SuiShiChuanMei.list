@@ -1,0 +1,15 @@
+# SuiShiChuanMei - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 91friend.com, proxy
+host-suffix, adsit.cn, proxy
+host-suffix, aojiamarly.com, proxy
+host-suffix, ebaidutv.com, proxy
+host-suffix, mipujia.cn, proxy
+host-suffix, mipujia.com, proxy
+host-suffix, mobhui.cn, proxy
+host-suffix, mobhui.com, proxy
+host-suffix, quyaoya.cn, proxy
+host-suffix, quyaoya.com, proxy
+host-suffix, smartsocial.cn, proxy
+host-suffix, socialjia.com, proxy
+host-suffix, socialpls.com, proxy
+host-suffix, weibopie.com, proxy

@@ -1,0 +1,4 @@
+# Disqus - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, disqus.com, proxy
+host-suffix, disquscdn.com, proxy
+host-suffix, disqusservice.com, proxy

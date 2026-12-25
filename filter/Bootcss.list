@@ -1,0 +1,4 @@
+# Bootcss - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bootcdn.cn, proxy
+host-suffix, bootcss.com, proxy
+host-suffix, phpcomposer.com, proxy

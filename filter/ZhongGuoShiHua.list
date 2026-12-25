@@ -1,0 +1,6 @@
+# ZhongGuoShiHua - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, sinopec-usa.com, proxy
+host-suffix, sinopec.com, proxy
+host-suffix, sinopecgroup.com, proxy
+host-suffix, sinopecnews.com.cn, proxy
+host-suffix, sinopecsales.com, proxy

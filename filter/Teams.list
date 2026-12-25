@@ -1,0 +1,5 @@
+# Teams - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, teams.events.data.microsoft.com, proxy
+host-suffix, teams.cdn.live.net, proxy
+host-suffix, teams.live.com, proxy
+host-suffix, teams.microsoft.com, proxy

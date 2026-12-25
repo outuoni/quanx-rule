@@ -1,0 +1,5 @@
+# HP - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, hp.com, proxy
+host-suffix, hpstore-china.com, proxy
+host-suffix, hpstore.com, proxy
+host-suffix, hpstore.corpmerchandise.com, proxy

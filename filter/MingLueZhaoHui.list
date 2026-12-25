@@ -1,0 +1,19 @@
+# MingLueZhaoHui - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 3wnet.cn, proxy
+host-suffix, admonitor.org, proxy
+host-suffix, grpindex.com, proxy
+host-suffix, miaozhen.cn, proxy
+host-suffix, miaozhen.com, proxy
+host-suffix, mlt.pub, proxy
+host-suffix, momentad.com, proxy
+host-suffix, mzfile.com, proxy
+host-suffix, mzhen.cn, proxy
+host-suffix, mzhen.com, proxy
+host-suffix, mzsvn.com, proxy
+host-suffix, stfile.com, proxy
+host-suffix, supertool.net.cn, proxy
+host-suffix, touchjoin.com, proxy
+host-suffix, touchjoint.com, proxy
+host-suffix, withdata.cn, proxy
+host-suffix, withwinds.com, proxy
+host-suffix, xueto.com, proxy

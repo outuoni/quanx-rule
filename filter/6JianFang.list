@@ -1,0 +1,20 @@
+# 6JianFang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 6.cn, proxy
+host-suffix, 6.com.cn, proxy
+host-suffix, 6imgcss.cn, proxy
+host-suffix, 6resource.cn, proxy
+host-suffix, 6rooms.com, proxy
+host-suffix, 6static.cn, proxy
+host-suffix, 6staticcdn.cn, proxy
+host-suffix, 6webimg.cn, proxy
+host-suffix, ccpod.com, proxy
+host-suffix, faceroom.cn, proxy
+host-suffix, footbig.com, proxy
+host-suffix, huanpeng.com, proxy
+host-suffix, imgjs6.cn, proxy
+host-suffix, luyanhui.com, proxy
+host-suffix, sixresource.cn, proxy
+host-suffix, sixstatic.cn, proxy
+host-suffix, webimgs.cn, proxy
+host-suffix, wwwstatic.cn, proxy
+host-suffix, xiu123.cn, proxy

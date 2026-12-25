@@ -1,0 +1,14 @@
+# 4399 - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 4399.cn, proxy
+host-suffix, 4399.com, proxy
+host-suffix, 4399.net, proxy
+host-suffix, 4399api.com, proxy
+host-suffix, 4399dmw.com, proxy
+host-suffix, 4399pk.com, proxy
+host-suffix, 4399sj.com, proxy
+host-suffix, 5054399.com, proxy
+host-suffix, edu4399.com, proxy
+host-suffix, funnycore.com, proxy
+host-suffix, img4399.com, proxy
+host-suffix, qq163.com, proxy
+host-suffix, qq163.net, proxy

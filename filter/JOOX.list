@@ -1,0 +1,9 @@
+# JOOX - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, i-joox.com, proxy
+host-suffix, joox.com, proxy
+host-suffix, sanook.com, proxy
+host-keyword, jooxweb-api, proxy
+user-agent, JOOX*, proxy
+user-agent, WeMusic*, proxy
+ip-cidr, 119.28.182.0/23, proxy
+ip-cidr, 203.205.234.0/23, proxy

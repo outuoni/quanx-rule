@@ -1,0 +1,7 @@
+# LvMiLianChuang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, aqara.cn, proxy
+host-suffix, aqara.com, proxy
+host-suffix, aqara.com.cn, proxy
+host-suffix, lumiunited.cn, proxy
+host-suffix, lumiunited.com, proxy
+host-suffix, lumiunited.com.cn, proxy

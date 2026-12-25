@@ -1,0 +1,14 @@
+# CKJR - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 51ckjr.com, proxy
+host-suffix, ckjr001.cn, proxy
+host-suffix, ckjr001.com, proxy
+host-suffix, ckjryy.com, proxy
+host-suffix, meituo.shop, proxy
+host-suffix, myckjr.cn, proxy
+host-suffix, myckjr.com, proxy
+host-suffix, qxckjr.com, proxy
+host-suffix, sxyckjr.com, proxy
+host-suffix, tengkackjr.com, proxy
+host-suffix, tengkaxx.com, proxy
+host-suffix, tjckjr.com, proxy
+host-suffix, tkckjr.com, proxy

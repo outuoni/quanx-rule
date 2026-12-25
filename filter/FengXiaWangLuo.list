@@ -1,0 +1,9 @@
+# FengXiaWangLuo - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 158c.com, proxy
+host-suffix, ali213.net, proxy
+host-suffix, fengyx.com, proxy
+host-suffix, fhyx.com, proxy
+host-suffix, iyouxia.com, proxy
+host-suffix, qu2345.com, proxy
+host-suffix, wy213.com, proxy
+host-suffix, wy213.net, proxy

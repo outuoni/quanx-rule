@@ -1,0 +1,5 @@
+# WeiZhiYunDong - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, dicom365.com, proxy
+host-suffix, dycom365.com, proxy
+host-suffix, wedcm.com, proxy
+host-suffix, weiyunyingxiang.com, proxy

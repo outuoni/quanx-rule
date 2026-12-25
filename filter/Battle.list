@@ -1,0 +1,9 @@
+# Battle - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, blizzard.nefficient.co.kr, proxy
+host, blzddist1-a.akamaihd.net, proxy
+host, blzddistkr1-a.akamaihd.net, proxy
+host, bnetproduct-a.akamaihd.net, proxy
+host, cdn.blz-contentstack.com, proxy
+host-suffix, battle.net, proxy
+host-suffix, battlenet.com.cn, proxy
+host-suffix, blizzard.com, proxy

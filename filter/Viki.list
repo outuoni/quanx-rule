@@ -1,0 +1,9 @@
+# Viki - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, kalhlspd-a.akamaihd.net, proxy
+host-suffix, m-content-viki.s.llnwi.net, proxy
+host-suffix, twemoji.maxcdn.com, proxy
+host-suffix, viki.com, proxy
+host-suffix, viki.io, proxy
+host-suffix, viki.net, proxy
+host-suffix, vikidash.akamaized.net, proxy
+host-suffix, vikiplatform.com, proxy

@@ -1,0 +1,14 @@
+# LianMeng - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 2333333333333.com, proxy
+host-suffix, bqtalk.com, proxy
+host-suffix, faceu.com, proxy
+host-suffix, faceu.com.cn, proxy
+host-suffix, faceu.mobi, proxy
+host-suffix, faceu.net, proxy
+host-suffix, heycan.com, proxy
+host-suffix, qmoji.mobi, proxy
+host-suffix, qmoji.net, proxy
+host-suffix, ulikecam.cn, proxy
+host-suffix, ulikecam.com, proxy
+host-suffix, ulikecam.mobi, proxy
+host-suffix, ulikecam.net, proxy

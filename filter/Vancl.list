@@ -1,0 +1,4 @@
+# Vancl - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, vancl.com, proxy
+host-suffix, vanclimg.com, proxy
+host-suffix, vcimg.com, proxy

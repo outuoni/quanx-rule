@@ -1,0 +1,6 @@
+# Olevod - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, haiwaikan.com, proxy
+host-suffix, iole.tv, proxy
+host-suffix, olehd.com, proxy
+host-suffix, olelive.com, proxy
+host-keyword, olevod, proxy

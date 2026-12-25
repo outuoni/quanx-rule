@@ -1,0 +1,23 @@
+# RuanMei - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 6655.com, proxy
+host-suffix, cike.cn, proxy
+host-suffix, cooldock.com, proxy
+host-suffix, dnsnut.com, proxy
+host-suffix, fengkeji.com, proxy
+host-suffix, henku.com, proxy
+host-suffix, ithome.com, proxy
+host-suffix, ithome.net, proxy
+host-suffix, jimeng.com, proxy
+host-suffix, lapin365.com, proxy
+host-suffix, loogoo.com, proxy
+host-suffix, ruanmei.cn, proxy
+host-suffix, ruanmei.com, proxy
+host-suffix, saayaa.com, proxy
+host-suffix, souxia.com, proxy
+host-suffix, tweakcube.com, proxy
+host-suffix, vista123.com, proxy
+host-suffix, wanhongbao.com, proxy
+host-suffix, win7china.com, proxy
+host-suffix, win8china.com, proxy
+host-suffix, yaodu365.com, proxy
+host-suffix, zuihuimai.com, proxy

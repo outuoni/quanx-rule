@@ -1,0 +1,11 @@
+# BaiFenDian - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, baifendian.com, proxy
+host-suffix, bfdcdn.com, proxy
+host-suffix, bfdcloud.com, proxy
+host-suffix, blingoffice.com, proxy
+host-suffix, marimall.cn, proxy
+host-suffix, mediaforce.cn, proxy
+host-suffix, pdeepmatrix.com, proxy
+host-suffix, percent.cn, proxy
+host-suffix, pertalk.cn, proxy
+host-suffix, xworld.net.cn, proxy

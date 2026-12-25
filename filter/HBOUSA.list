@@ -1,0 +1,12 @@
+# HBOUSA - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, wmff.warnermediacdn.com, proxy
+host-suffix, cinemax.com, proxy
+host-suffix, discomax.com, proxy
+host-suffix, h264.io, proxy
+host-suffix, hbomax.com, proxy
+host-suffix, hbomaxcdn.com, proxy
+host-suffix, hbomaxdash.s.llnwi.net, proxy
+host-suffix, hbonow.com, proxy
+host-suffix, max.com, proxy
+host-suffix, maxgo.com, proxy
+user-agent, HBOMAX*, proxy

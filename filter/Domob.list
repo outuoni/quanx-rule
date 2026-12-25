@@ -1,0 +1,27 @@
+# Domob - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, dmaow.com, proxy
+host-suffix, dmrta.com, proxy
+host-suffix, dmrtb.cn, proxy
+host-suffix, dmrtb.com, proxy
+host-suffix, dmvideo.cn, proxy
+host-suffix, dmvideo.mobi, proxy
+host-suffix, dmvideo.net, proxy
+host-suffix, dmvideo.org, proxy
+host-suffix, dmyouxi.com, proxy
+host-suffix, domob-inc.cn, proxy
+host-suffix, domob-inc.com, proxy
+host-suffix, domob.cn, proxy
+host-suffix, domob.com.cn, proxy
+host-suffix, domob.org, proxy
+host-suffix, domobcdn.cn, proxy
+host-suffix, domobcdn.com, proxy
+host-suffix, domobnetwork.com, proxy
+host-suffix, duomeng.cn, proxy
+host-suffix, duomeng.net, proxy
+host-suffix, duomeng.org, proxy
+host-suffix, modh.cn, proxy
+host-suffix, modh.com.cn, proxy
+host-suffix, moxz.cn, proxy
+host-suffix, moxz.net, proxy
+host-suffix, ugdesk.cn, proxy
+host-suffix, ugdesk.com, proxy

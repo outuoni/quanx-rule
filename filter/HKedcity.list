@@ -1,0 +1,4 @@
+# HKedcity - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, edcity.hk, proxy
+host-suffix, hkedcity.net, proxy
+host-suffix, hkreadingcity.net, proxy

@@ -1,0 +1,9 @@
+# Shopify - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, myshopify.com, proxy
+host-suffix, shop.app, proxy
+host-suffix, shopify.com, proxy
+host-suffix, shopify.dev, proxy
+host-suffix, shopifycdn.com, proxy
+host-suffix, shopifycloud.com, proxy
+host-suffix, shopifystatus.com, proxy
+host-suffix, shopifysvc.com, proxy

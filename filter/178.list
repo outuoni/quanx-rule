@@ -1,0 +1,23 @@
+# 178 - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 178.com, proxy
+host-suffix, 178.net, proxy
+host-suffix, 766.com, proxy
+host-suffix, 766app.com, proxy
+host-suffix, 766er.com, proxy
+host-suffix, 766test.com, proxy
+host-suffix, a9vg.com, proxy
+host-suffix, bigccq.cn, proxy
+host-suffix, bjyueshenzj.com, proxy
+host-suffix, carry6.cn, proxy
+host-suffix, carry6.com, proxy
+host-suffix, carry6.net, proxy
+host-suffix, dospy.com, proxy
+host-suffix, nga.cn, proxy
+host-suffix, nga.wiki, proxy
+host-suffix, ngabbs.com, proxy
+host-suffix, ngacn.cc, proxy
+host-suffix, psnine.com, proxy
+host-suffix, stargame.com, proxy
+host-suffix, tgbus.com, proxy
+host-suffix, tgbusdata.cn, proxy
+host-suffix, xyous.com, proxy

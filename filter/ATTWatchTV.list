@@ -1,0 +1,7 @@
+# ATTWatchTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, att.tv, proxy
+host-suffix, atttvnow.com, proxy
+host-suffix, attwatchtv.com, proxy
+host-suffix, directv.com, proxy
+host-suffix, dtvce.com, proxy
+host-suffix, nettyinternet.com, proxy

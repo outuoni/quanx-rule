@@ -1,0 +1,8 @@
+# Docker - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, d1q6f0aelx0por.cloudfront.net, proxy
+host, d2wy8f7a9ursnm.cloudfront.net, proxy
+host, d36jcksde1wxzq.cloudfront.net, proxy
+host-suffix, compose-spec.io, proxy
+host-suffix, docker.com, proxy
+host-suffix, docker.io, proxy
+host-suffix, dockerhub.com, proxy

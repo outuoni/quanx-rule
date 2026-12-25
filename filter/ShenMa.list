@@ -1,0 +1,14 @@
+# ShenMa - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, shenma-inc.com, proxy
+host-suffix, sm.cn, proxy
+host-suffix, smapi.cn, proxy
+host-suffix, uczzd.cn, proxy
+host-suffix, uczzd.com, proxy
+host-suffix, uczzd.com.cn, proxy
+host-suffix, uczzd.net, proxy
+host-suffix, xiaoshuo1-sm.com, proxy
+host-suffix, xiaoshuo2-sm.com, proxy
+host-suffix, xiaoshuo3-sm.com, proxy
+host-suffix, xiaoshuo4-sm.com, proxy
+host-suffix, xiaoshuo5-sm.com, proxy
+host-suffix, yisou.com, proxy

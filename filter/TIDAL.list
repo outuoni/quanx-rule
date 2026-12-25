@@ -1,0 +1,7 @@
+# TIDAL - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, tidal-cms.s3.amazonaws.com, proxy
+host-suffix, tidal.com, proxy
+host-suffix, tidalhifi.com, proxy
+host-suffix, wimpmusic.com, proxy
+user-agent, TIDAL*, proxy
+user-agent, TIDAL*dia, proxy

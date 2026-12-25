@@ -1,0 +1,18 @@
+# XiaoGouKeJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 8moom.com, proxy
+host-suffix, moomv.com, proxy
+host-suffix, puppy888.com, proxy
+host-suffix, xgdq.com, proxy
+host-suffix, xgdqsn.com, proxy
+host-suffix, xiaogou111.com, proxy
+host-suffix, xiaogou222.com, proxy
+host-suffix, xiaogou333.com, proxy
+host-suffix, xiaogou444.com, proxy
+host-suffix, xiaogou555.com, proxy
+host-suffix, xiaogou666.com, proxy
+host-suffix, xiaogou777.com, proxy
+host-suffix, xiaogou888.com, proxy
+host-suffix, xiaogou999.com, proxy
+host-suffix, xiaogouds.com, proxy
+host-suffix, xiaogouzhineng.com, proxy
+host-suffix, zhongyangweixiu.com, proxy

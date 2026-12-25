@@ -1,0 +1,10 @@
+# OuPeng - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, adbxb.cn, proxy
+host-suffix, adbxb.com, proxy
+host-suffix, opfed.com, proxy
+host-suffix, opthink.cn, proxy
+host-suffix, oupeng.com, proxy
+host-suffix, oupeng.net.cn, proxy
+host-suffix, oupeng9.com, proxy
+host-suffix, oupengcloud.cn, proxy
+host-suffix, oupengcloud.net, proxy

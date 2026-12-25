@@ -1,0 +1,4 @@
+# HWTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 5itv.tv, proxy
+host-suffix, ocnttv.com, proxy
+user-agent, HWTVMobile*, proxy

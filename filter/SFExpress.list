@@ -1,0 +1,21 @@
+# SFExpress - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, feng1.com, proxy
+host-suffix, fslinker.com, proxy
+host-suffix, hbjia.net, proxy
+host-suffix, rongechain.com, proxy
+host-suffix, sf-airlines.com, proxy
+host-suffix, sf-cityrush.com, proxy
+host-suffix, sf-express.com, proxy
+host-suffix, sf-financial.com, proxy
+host-suffix, sf-intra-city.com, proxy
+host-suffix, sf-jf.com, proxy
+host-suffix, sf-saas.cn, proxy
+host-suffix, sf-saas.com, proxy
+host-suffix, sf-saas.com.cn, proxy
+host-suffix, sf-tech.com.cn, proxy
+host-suffix, sf.cn, proxy
+host-suffix, sfair.com, proxy
+host-suffix, sfbuy.com, proxy
+host-suffix, sfcar.hk, proxy
+host-suffix, sffix.cn, proxy
+host-suffix, sfgy.org, proxy

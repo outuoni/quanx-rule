@@ -1,0 +1,8 @@
+# DanDanZan - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 343480.com, proxy
+host-suffix, baduziyuan.com, proxy
+host-suffix, com-hs-hkdy.com, proxy
+host-suffix, czybjz.com, proxy
+host-suffix, dandanzan.com, proxy
+host-suffix, fjhps.com, proxy
+host-suffix, kuyunbo.club, proxy

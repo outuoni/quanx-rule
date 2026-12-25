@@ -1,0 +1,9 @@
+# DynDNS - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, blogdns.org, proxy
+host-suffix, dyn.com, proxy
+host-suffix, dyndns-ip.com, proxy
+host-suffix, dyndns-pics.com, proxy
+host-suffix, dyndns.org, proxy
+host-suffix, from-pr.com, proxy
+host-suffix, from-sd.com, proxy
+host-suffix, is-a-hunter.com, proxy

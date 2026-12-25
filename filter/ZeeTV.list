@@ -1,0 +1,10 @@
+# ZeeTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, z5.app, proxy
+host-suffix, z5.com, proxy
+host-suffix, zee5.com, proxy
+host-suffix, zee5.in, proxy
+host-suffix, zee5.tv, proxy
+host-suffix, zeebioskop.com, proxy
+host-suffix, zeetv.co.uk, proxy
+host-suffix, zeetv.com, proxy
+host-suffix, zeeuk.com, proxy

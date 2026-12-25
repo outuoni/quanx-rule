@@ -1,0 +1,6 @@
+# CWSeed - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, cwtv-amd-akamai.akamaized.net, proxy
+host, edge.cwtv-vod-ext.top.comcast.net, proxy
+host-suffix, cwseed.com, proxy
+host-suffix, cwtv.com, proxy
+host-suffix, thecwvideo.com, proxy

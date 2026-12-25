@@ -1,0 +1,17 @@
+# SkyGO - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, 7d1732c7c34624df5f1270e29cf8d1ea78695fd5.cws.conviva.com, proxy
+host, clientstream.launchdarkly.com, proxy
+host, sky.com.ssl.d1.sc.omtrdc.net, proxy
+host-suffix, 2cnt.net, proxy
+host-suffix, epgsky.com, proxy
+host-suffix, eu.ems.eos.comcast.com, proxy
+host-suffix, sky.com, proxy
+host-suffix, skyanywhere.com, proxy
+host-suffix, skycdp.com, proxy
+host-suffix, skygo.co.nz, proxy
+host-suffix, skysports.com, proxy
+host-suffix, xcal.tv, proxy
+host-suffix, xmidt-eu.comcast.net, proxy
+host-keyword, bskyb, proxy
+host-keyword, skygo, proxy
+host-keyword, skyliveuk, proxy

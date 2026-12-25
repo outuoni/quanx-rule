@@ -1,0 +1,9 @@
+# Bahamut - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, bahamut.akamaized.net, proxy
+host-suffix, bahamut.com.tw, proxy
+host-suffix, digicert.com, proxy
+host-suffix, gamer.com.tw, proxy
+host-suffix, gvt1.com, proxy
+host-suffix, hinet.net, proxy
+host-suffix, viblast.com, proxy
+user-agent, Anime*, proxy

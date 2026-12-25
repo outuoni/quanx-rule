@@ -1,0 +1,21 @@
+# LeJu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 91leju.cn, proxy
+host-suffix, 91leju.com.cn, proxy
+host-suffix, 91leju.net, proxy
+host-suffix, dichan.com, proxy
+host-suffix, dichan.net, proxy
+host-suffix, esfimg.com, proxy
+host-suffix, fangdudu.com, proxy
+host-suffix, houseimg.com, proxy
+host-suffix, ileju.cn, proxy
+host-suffix, ileju.com, proxy
+host-suffix, jiajuimg.com, proxy
+host-suffix, leju.cn, proxy
+host-suffix, leju.com, proxy
+host-suffix, ljimg.com, proxy
+host-suffix, quanup.com, proxy
+host-suffix, sousea.com, proxy
+host-suffix, xhaiwai.com, proxy
+host-suffix, xhwhouse.cn, proxy
+host-suffix, xhwhouse.com, proxy
+host-suffix, yiqisooimg.com, proxy

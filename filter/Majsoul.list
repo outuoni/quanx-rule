@@ -1,0 +1,12 @@
+# Majsoul - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, game.maj-soul.com, proxy
+host-suffix, gateway-cdn.maj-soul.com, proxy
+host-suffix, gateway-hw.maj-soul.com, proxy
+host-suffix, gateway-sy.catmjstudio.com, proxy
+host-suffix, gateway-sy.maj-soul.com, proxy
+host-suffix, gateway-v2.maj-soul.com, proxy
+host-suffix, lb-cdn.maj-soul.com, proxy
+host-suffix, lb-hw.maj-soul.com, proxy
+host-suffix, lb-sy.maj-soul.com, proxy
+host-suffix, lb-v2.maj-soul.com, proxy
+host-suffix, majsoul-hk-client.cn-hongkong.log.aliyuncs.com, proxy

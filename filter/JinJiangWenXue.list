@@ -1,0 +1,8 @@
+# JinJiangWenXue - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, chaba123.com, proxy
+host-suffix, jjwxc.cn, proxy
+host-suffix, jjwxc.com, proxy
+host-suffix, jjwxc.net, proxy
+host-suffix, jjwxc.org, proxy
+host-suffix, jjycw.net, proxy
+host-suffix, robook.com, proxy

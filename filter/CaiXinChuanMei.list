@@ -1,0 +1,25 @@
+# CaiXinChuanMei - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, caing.cn, proxy
+host-suffix, caing.com, proxy
+host-suffix, caixin.com, proxy
+host-suffix, caixinmedia.cn, proxy
+host-suffix, caixinmedia.com, proxy
+host-suffix, caixinmedia.com.cn, proxy
+host-suffix, caixinonline.com, proxy
+host-suffix, healthpoint.cn, proxy
+host-suffix, healthpoint.com.cn, proxy
+host-suffix, icaing.cn, proxy
+host-suffix, jianhangcaifu.com, proxy
+host-suffix, lifetmt.cn, proxy
+host-suffix, lifetmt.com, proxy
+host-suffix, lifetmt.com.cn, proxy
+host-suffix, lifetmt.net, proxy
+host-suffix, lifetmt.org, proxy
+host-suffix, weinews.cn, proxy
+host-suffix, weinews.com.cn, proxy
+host-suffix, whyenjoy.com, proxy
+host-suffix, whyenjoy.com.cn, proxy
+host-suffix, wusuobuneng.cn, proxy
+host-suffix, wusuobuneng.com, proxy
+host-suffix, wusuobuneng.com.cn, proxy
+host-suffix, wusuobuneng.org, proxy

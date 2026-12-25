@@ -1,0 +1,19 @@
+# PrimeVideo - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, atv-ps.amazon.com, proxy
+host, avodmp4s3ww-a.akamaihd.net, proxy
+host, d1v5ir2lpwr8os.cloudfront.net, proxy
+host, d22qjgkvxw22r6.cloudfront.net, proxy
+host, d25xi40x97liuc.cloudfront.net, proxy
+host, d27xxe7juh1us6.cloudfront.net, proxy
+host, dmqdd6hw24ucf.cloudfront.net, proxy
+host, fls-na.amazon.com, proxy
+host, www.amazon.com, proxy
+host-suffix, aiv-cdn.net, proxy
+host-suffix, aiv-delivery.net, proxy
+host-suffix, amazonvideo.com, proxy
+host-suffix, media-amazon.com, proxy
+host-suffix, primevideo.com, proxy
+host-suffix, pv-cdn.net, proxy
+host-keyword, avoddashs, proxy
+user-agent, InstantVideo.US*, proxy
+user-agent, Prime%20Video*, proxy

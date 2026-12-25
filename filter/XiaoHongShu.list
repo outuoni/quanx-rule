@@ -1,0 +1,5 @@
+# XiaoHongShu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, fengkongcloud.com, proxy
+host-suffix, xhscdn.com, proxy
+host-suffix, xhscdn.net, proxy
+host-suffix, xiaohongshu.com, proxy

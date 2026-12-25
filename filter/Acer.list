@@ -1,0 +1,6 @@
+# Acer - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, acer-group.com, proxy
+host-suffix, acer.com, proxy
+host-suffix, acer.com.cn, proxy
+host-suffix, founderpc.cn, proxy
+host-suffix, founderpc.com, proxy

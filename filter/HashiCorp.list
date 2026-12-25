@@ -1,0 +1,9 @@
+# HashiCorp - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, consul.io, proxy
+host-suffix, hashicorp.com, proxy
+host-suffix, nomadproject.io, proxy
+host-suffix, packer.io, proxy
+host-suffix, terraform.io, proxy
+host-suffix, vagrantcloud.com, proxy
+host-suffix, vagrantup.com, proxy
+host-suffix, vaultproject.io, proxy

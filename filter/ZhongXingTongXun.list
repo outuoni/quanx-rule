@@ -1,0 +1,21 @@
+# ZhongXingTongXun - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 3gcare.cn, proxy
+host-suffix, nubia.cc, proxy
+host-suffix, nubia.cn, proxy
+host-suffix, nubia.com, proxy
+host-suffix, nubia.com.cn, proxy
+host-suffix, nubia.mobi, proxy
+host-suffix, nubia.net.cn, proxy
+host-suffix, redmagic.com, proxy
+host-suffix, shouhubao.com.cn, proxy
+host-suffix, zte.com.cn, proxy
+host-suffix, zte.net, proxy
+host-suffix, ztedevice.com, proxy
+host-suffix, ztedevice.com.cn, proxy
+host-suffix, ztedevices.com, proxy
+host-suffix, ztehotel.com, proxy
+host-suffix, ztehotel.com.cn, proxy
+host-suffix, ztehotel.net, proxy
+host-suffix, ztemall.com, proxy
+host-suffix, ztems.com, proxy
+host-suffix, zxingyun.com, proxy

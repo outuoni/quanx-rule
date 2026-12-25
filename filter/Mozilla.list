@@ -1,0 +1,22 @@
+# Mozilla - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bugzilla.org, proxy
+host-suffix, crates.io, proxy
+host-suffix, docs.rs, proxy
+host-suffix, extensionworkshop.com, proxy
+host-suffix, firefox.com, proxy
+host-suffix, firefox.com.cn, proxy
+host-suffix, firefoxusercontent.com, proxy
+host-suffix, getpocket.com, proxy
+host-suffix, mdn.mozillademos.org, proxy
+host-suffix, media.prod.mdn.mozit.cloud, proxy
+host-suffix, mofoprod.net, proxy
+host-suffix, mozilla.com, proxy
+host-suffix, mozilla.community, proxy
+host-suffix, mozilla.net, proxy
+host-suffix, mozilla.org, proxy
+host-suffix, pocket-image-cache.com, proxy
+host-suffix, rust-lang.org, proxy
+host-suffix, rustup.rs, proxy
+host-suffix, seamonkey-project.org, proxy
+host-suffix, sentry.prod.mozaws.net, proxy
+host-suffix, thunderbird.net, proxy

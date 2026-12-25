@@ -1,0 +1,14 @@
+# GlobalSign - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, globalsign-media.com, proxy
+host-suffix, globalsign.be, proxy
+host-suffix, globalsign.ch, proxy
+host-suffix, globalsign.co.uk, proxy
+host-suffix, globalsign.com, proxy
+host-suffix, globalsign.com.au, proxy
+host-suffix, globalsign.com.hk, proxy
+host-suffix, globalsign.com.sg, proxy
+host-suffix, globalsign.es, proxy
+host-suffix, globalsign.eu, proxy
+host-suffix, globalsign.fr, proxy
+host-suffix, globalsign.net, proxy
+host-suffix, globalsign.nl, proxy

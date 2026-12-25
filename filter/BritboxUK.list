@@ -1,0 +1,9 @@
+# BritboxUK - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, itvpnp.live.ott.irdeto.com, proxy
+host, itvpnp.stage.ott.irdeto.com, proxy
+host-suffix, bb-static.com, proxy
+host-suffix, bbc.co.uk, proxy
+host-suffix, britbox.co.uk, proxy
+host-suffix, britbox.com, proxy
+host-suffix, itv.com, proxy
+host-suffix, massive-itv.com, proxy

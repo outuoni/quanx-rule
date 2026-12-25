@@ -1,0 +1,6 @@
+# HuluJP - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, happyon.jp, proxy
+host-suffix, hjholdings.jp, proxy
+host-suffix, hulu.jp, proxy
+host-suffix, streaks.jp, proxy
+host-suffix, yb.uncn.jp, proxy

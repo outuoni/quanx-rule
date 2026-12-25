@@ -1,0 +1,4 @@
+# PotatoChat - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+ip-cidr, 13.251.24.0/24, proxy
+ip-cidr, 13.251.41.0/24, proxy
+ip-cidr, 17.252.156.0/23, proxy

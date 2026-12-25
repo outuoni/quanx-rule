@@ -1,0 +1,10 @@
+# CaiNiao - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 56che.com, proxy
+host-suffix, cainiao-inc.cn, proxy
+host-suffix, cainiao-inc.com, proxy
+host-suffix, cainiao-inc.net, proxy
+host-suffix, cainiao.com, proxy
+host-suffix, cainiao.com.cn, proxy
+host-suffix, cainiaoyizhan.com, proxy
+host-suffix, guoguo-app.com, proxy
+host-suffix, xiaog.xyz, proxy

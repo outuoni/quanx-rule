@@ -1,0 +1,13 @@
+# Hupu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, afpchinesesports.com, proxy
+host-suffix, goalhi.cn, proxy
+host-suffix, hellof1.com, proxy
+host-suffix, hoopchina.com, proxy
+host-suffix, hoopchina.com.cn, proxy
+host-suffix, hupu.com, proxy
+host-suffix, hupu.gg, proxy
+host-suffix, hupu.io, proxy
+host-suffix, hupucdn.com, proxy
+host-suffix, hupujrs.com, proxy
+host-suffix, shihuo.cn, proxy
+host-suffix, vwanjia.com, proxy

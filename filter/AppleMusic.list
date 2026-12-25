@@ -1,0 +1,11 @@
+# AppleMusic - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, aod-ssl.itunes.apple.com, proxy
+host, aod.itunes.apple.com, proxy
+host, audio-ssl.itunes.apple.com, proxy
+host, audio.itunes.apple.com, proxy
+host, mvod.itunes.apple.com, proxy
+host, streamingaudio.itunes.apple.com, proxy
+host-suffix, applemusic.com, proxy
+host-suffix, blobstore.apple.com, proxy
+host-suffix, music.apple.com, proxy
+user-agent, Music*, proxy

@@ -1,0 +1,9 @@
+# ZhiYunZhong - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 2taobao2jd.com, proxy
+host-suffix, appgrub.com, proxy
+host-suffix, cloudau.cn, proxy
+host-suffix, iappad.com, proxy
+host-suffix, iapprank.com, proxy
+host-suffix, igo52.com, proxy
+host-suffix, optaim.cn, proxy
+host-suffix, optaim.com, proxy

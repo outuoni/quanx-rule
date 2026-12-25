@@ -1,0 +1,4 @@
+# U17 - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, u17.com, proxy
+host-suffix, u17i.com, proxy
+host-suffix, u17t.com, proxy

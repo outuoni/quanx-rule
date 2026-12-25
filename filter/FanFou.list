@@ -1,0 +1,5 @@
+# FanFou - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, comox.cn, proxy
+host-suffix, comum.cn, proxy
+host-suffix, ifanfou.cn, proxy
+host-suffix, mlj130.cn, proxy

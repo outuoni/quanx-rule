@@ -1,0 +1,22 @@
+# YouMengChuangXiang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 97973.com, proxy
+host-suffix, 97973.com.cn, proxy
+host-suffix, carrydj.com, proxy
+host-suffix, fldvz.cn, proxy
+host-suffix, hj-dog.com, proxy
+host-suffix, jyjqdn.cn, proxy
+host-suffix, lccnxn.cn, proxy
+host-suffix, ljnvb.cn, proxy
+host-suffix, lzcmm9x.cn, proxy
+host-suffix, maozhuar.cn, proxy
+host-suffix, maozhuar.com, proxy
+host-suffix, maozhuar.com.cn, proxy
+host-suffix, shsyfzq.cn, proxy
+host-suffix, smmdn.cn, proxy
+host-suffix, sylqmn.cn, proxy
+host-suffix, xcmy0.cn, proxy
+host-suffix, xuanyaodang.cn, proxy
+host-suffix, xuanyaodang.com, proxy
+host-suffix, xuanyaodang.net, proxy
+host-suffix, yblxyp.cn, proxy
+host-suffix, youmengchuangxiang.com, proxy

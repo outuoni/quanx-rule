@@ -1,0 +1,8 @@
+# EHGallery - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, e-hentai.org, proxy
+host-suffix, ehgt.org, proxy
+host-suffix, ehwiki.org, proxy
+host-suffix, exhentai.org, proxy
+host-suffix, hath.network, proxy
+host-suffix, hentaiverse.org, proxy
+ip-cidr, 178.175.128.0/21, proxy

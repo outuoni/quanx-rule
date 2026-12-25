@@ -1,0 +1,10 @@
+# FengHuangWang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, fengcx.com, proxy
+host-suffix, fengedu.com, proxy
+host-suffix, fengzhibo.com.cn, proxy
+host-suffix, ifeng.com, proxy
+host-suffix, ifengimg.com, proxy
+host-suffix, ifengweekly.com, proxy
+host-suffix, phoenixcenter.cn, proxy
+host-suffix, phoenixtv.com, proxy
+host-suffix, phoenixtv.com.cn, proxy

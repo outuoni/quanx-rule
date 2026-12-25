@@ -1,0 +1,7 @@
+# Zendesk - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, outbound.io, proxy
+host-suffix, zdassets.com, proxy
+host-suffix, zdusercontent.com, proxy
+host-suffix, zendesk.com, proxy
+host-suffix, zndsk.com, proxy
+host-suffix, zopim.com, proxy

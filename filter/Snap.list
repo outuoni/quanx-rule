@@ -1,0 +1,7 @@
+# Snap - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, sc-cdn.net, proxy
+host-suffix, snap-dev.net, proxy
+host-suffix, snap.com, proxy
+host-suffix, snapads.com, proxy
+host-suffix, snapchat.com, proxy
+host-suffix, snapkit.co, proxy

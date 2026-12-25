@@ -1,0 +1,6 @@
+# Comodo - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, comodo.com, proxy
+host-suffix, comodoca.com, proxy
+host-suffix, comodoca2.com, proxy
+host-suffix, comodoca3.com, proxy
+host-suffix, comodoca4.com, proxy

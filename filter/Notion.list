@@ -1,0 +1,7 @@
+# Notion - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, http-inputs-notion.splunkcloud.com, proxy
+host-suffix, notion-static.com, proxy
+host-suffix, notion.com, proxy
+host-suffix, notion.new, proxy
+host-suffix, notion.site, proxy
+host-suffix, notion.so, proxy

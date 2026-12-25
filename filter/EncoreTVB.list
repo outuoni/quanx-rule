@@ -1,0 +1,7 @@
+# EncoreTVB - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, bcbolt446c5271-a.akamaihd.net, proxy
+host, content.jwplatform.com, proxy
+host, edge.api.brightcove.com, proxy
+host, videos-f.jwpsrv.com, proxy
+host-suffix, encoretvb.com, proxy
+user-agent, encoreTVB*, proxy

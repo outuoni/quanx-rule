@@ -1,0 +1,8 @@
+# CHT - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, cht.com.tw, proxy
+host-suffix, chtf.org.tw, proxy
+host-suffix, emome.net, proxy
+host-suffix, gtlsca.nat.gov.tw, proxy
+host-suffix, hinet.net, proxy
+host-suffix, litv.tv, proxy
+host-suffix, xuite.net, proxy

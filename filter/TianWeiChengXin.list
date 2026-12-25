@@ -1,0 +1,24 @@
+# TianWeiChengXin - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 4006663999.cn, proxy
+host-suffix, 6rencn.com, proxy
+host-suffix, dcocsp.cn, proxy
+host-suffix, ev-ssl.cn, proxy
+host-suffix, ev-ssl.com.cn, proxy
+host-suffix, fxg365.cn, proxy
+host-suffix, helloid.cn, proxy
+host-suffix, itrus.cn, proxy
+host-suffix, itrus.com, proxy
+host-suffix, itrus.com.cn, proxy
+host-suffix, itrus.net.cn, proxy
+host-suffix, itruscloud.com, proxy
+host-suffix, itrusign.cn, proxy
+host-suffix, itrusign.com, proxy
+host-suffix, mingjian365.cn, proxy
+host-suffix, mingjian365.com, proxy
+host-suffix, mingjian365.net, proxy
+host-suffix, mj365.club, proxy
+host-suffix, mj365.site, proxy
+host-suffix, mj365.vip, proxy
+host-suffix, nowhttps.com, proxy
+host-suffix, yunssl.cn, proxy
+host-suffix, yunssl.com, proxy

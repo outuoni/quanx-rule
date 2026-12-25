@@ -1,0 +1,6 @@
+# Spark - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, amplitude.com, proxy
+host-suffix, firebaseio.com, proxy
+host-suffix, hockeyapp.net, proxy
+host-suffix, readdle.com, proxy
+host-suffix, smartmailcloud.com, proxy

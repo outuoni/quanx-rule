@@ -1,0 +1,12 @@
+# XueQiu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, aiganggu.com, proxy
+host-suffix, danjuanapp.com, proxy
+host-suffix, danjuanfunds.com, proxy
+host-suffix, iganggu.com, proxy
+host-suffix, imedao.com, proxy
+host-suffix, imeigu.cn, proxy
+host-suffix, imeigu.com.cn, proxy
+host-suffix, ncfjj.com, proxy
+host-suffix, snowballfinance.com, proxy
+host-suffix, snowballsecurities.com, proxy
+host-suffix, xueqiu.com, proxy

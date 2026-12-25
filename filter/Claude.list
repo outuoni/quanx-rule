@@ -1,0 +1,4 @@
+# Claude - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, cdn.usefathom.com, proxy
+host-suffix, anthropic.com, proxy
+host-suffix, claude.ai, proxy

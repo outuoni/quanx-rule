@@ -1,0 +1,9 @@
+# Limelight - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, delvenetworks.com, proxy
+host-suffix, limelight.com, proxy
+host-suffix, lldns.net, proxy
+host-suffix, llnw-trials.com, proxy
+host-suffix, llnw.com, proxy
+host-suffix, llnw.net, proxy
+host-suffix, llnwd.net, proxy
+host-suffix, llnwi.net, proxy

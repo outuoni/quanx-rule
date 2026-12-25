@@ -1,0 +1,8 @@
+# PikPak - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, dlandroid.rcv.sandai.net, proxy
+host-suffix, hub5idx.v6.shub.sandai.net, proxy
+host-suffix, hub5pn.wap.sandai.net, proxy
+host-suffix, hub5pnc.sandai.net, proxy
+host-suffix, hub5pr.v6.phub.sandai.net, proxy
+host-suffix, hubciddata.sandai.net, proxy
+host-keyword, mypikpak, proxy

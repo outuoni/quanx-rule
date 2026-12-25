@@ -1,0 +1,6 @@
+# JianShu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, baijii.com, proxy
+host-suffix, jianshu.com, proxy
+host-suffix, jianshu.io, proxy
+host-suffix, jianshuapi.com, proxy
+host-suffix, shengmingfa.com, proxy

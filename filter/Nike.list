@@ -1,0 +1,12 @@
+# Nike - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, nike.com, proxy
+host-suffix, nike.com.br, proxy
+host-suffix, nike.com.hk, proxy
+host-suffix, nikecdn.com, proxy
+host-suffix, nikecloud.com, proxy
+host-suffix, nikeinc.com.cn, proxy
+host-suffix, nikestore.com.au, proxy
+host-suffix, niketracking.com, proxy
+host-suffix, static-nike.com, proxy
+host-suffix, swoo.sh, proxy
+host-suffix, swoosh.com, proxy

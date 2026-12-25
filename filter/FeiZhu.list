@@ -1,0 +1,21 @@
+# FeiZhu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, alitrip.com, proxy
+host-suffix, asczwa.com, proxy
+host-suffix, asczxcefsv.com, proxy
+host-suffix, bcvbw.com, proxy
+host-suffix, dfkhgj.com, proxy
+host-suffix, edcdfg.com, proxy
+host-suffix, ereuiib.com, proxy
+host-suffix, fdfgdf.cn, proxy
+host-suffix, feizhu.cn, proxy
+host-suffix, feizhu.com, proxy
+host-suffix, fliggy.com, proxy
+host-suffix, fliggy.hk, proxy
+host-suffix, iuynfg.com, proxy
+host-suffix, jhgtgb.com, proxy
+host-suffix, mnbvbqw.com, proxy
+host-suffix, ujmjk.com, proxy
+host-suffix, vfvdf.com, proxy
+host-suffix, xcvvs.com, proxy
+host-suffix, zxczw.com, proxy
+host-suffix, zzxca.com, proxy

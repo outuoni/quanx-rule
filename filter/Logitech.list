@@ -1,0 +1,10 @@
+# Logitech - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, logi.com, proxy
+host-suffix, logicool.co.jp, proxy
+host-suffix, logicoolg.com, proxy
+host-suffix, logitech.biz, proxy
+host-suffix, logitech.com, proxy
+host-suffix, logitech.fr, proxy
+host-suffix, logitechg.com, proxy
+host-suffix, logitechg.fr, proxy
+host-suffix, worldsfastestgamer.net, proxy

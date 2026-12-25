@@ -1,0 +1,20 @@
+# ByteDanceDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, douyin.com, proxy
+host-suffix, amemv.com, proxy
+host-suffix, ixigua.com, proxy
+host-suffix, ixiguavideo.com, proxy
+host-suffix, pstatp.com, proxy
+host-suffix, snssdk.com, proxy
+host-suffix, toutiao.com, proxy
+host-suffix, toutiaoimg.com, proxy
+host-suffix, feishu.cn, proxy
+host-suffix, feishucdn.com, proxy
+host-suffix, bytedance.net, proxy
+host-suffix, bytedns.net, proxy
+host-suffix, bytednsdoc.com, proxy
+host-suffix, byted-static.com, proxy
+host-suffix, bytecdn.cn, proxy
+host-suffix, sanxin3.cn, proxy
+host-suffix, ifeng.com, proxy
+host-suffix, ifengimg.com, proxy
+host-suffix, ixlsl.com, proxy

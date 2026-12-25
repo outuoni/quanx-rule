@@ -1,0 +1,5 @@
+# Patreon - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, live-patreon-marketing.pantheonsite.io, proxy
+host-suffix, patreon.com, proxy
+host-suffix, patreoncommunity.com, proxy
+host-suffix, patreonusercontent.com, proxy

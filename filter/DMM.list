@@ -1,0 +1,21 @@
+# DMM - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, akabeesoft2.com, proxy
+host-suffix, akabeesoft3.com, proxy
+host-suffix, akatsukiworks.com, proxy
+host-suffix, alicesoft.com, proxy
+host-suffix, api-p.videomarket.jp, proxy
+host-suffix, cosmiccute.com, proxy
+host-suffix, ddo.jp, proxy
+host-suffix, dmm-extension.com, proxy
+host-suffix, dmm.co.jp, proxy
+host-suffix, dmm.com, proxy
+host-suffix, dmm.hk, proxy
+host-suffix, dmmapis.com, proxy
+host-suffix, dmmrex.com, proxy
+host-suffix, hibiki-site.com, proxy
+host-suffix, minori.ph, proxy
+host-suffix, navismithapis-cdn.com, proxy
+host-suffix, tenco.cc, proxy
+host-suffix, wheel-soft.com, proxy
+ip-cidr, 125.6.189.7/32, proxy
+ip-cidr, 203.104.209.7/32, proxy

@@ -1,0 +1,8 @@
+# VK - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, mvk.com, proxy
+host-suffix, userapi.com, proxy
+host-suffix, vk-cdn.me, proxy
+host-suffix, vk-cdn.net, proxy
+host-suffix, vk-portal.net, proxy
+host-suffix, vk.cc, proxy
+host-suffix, vk.com, proxy

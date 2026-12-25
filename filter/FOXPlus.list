@@ -1,0 +1,8 @@
+# FOXPlus - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, cdn-fox-networks-group-green.akamaized.net, proxy
+host, d3cv4a9a9wh0bt.cloudfront.net, proxy
+host, foxsports01-i.akamaihd.net, proxy
+host, foxsports02-i.akamaihd.net, proxy
+host, foxsports03-i.akamaihd.net, proxy
+host, staticasiafox.akamaized.net, proxy
+host-suffix, foxplus.com, proxy

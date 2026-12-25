@@ -1,0 +1,5 @@
+# MOMOShop - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, momo.dm, proxy
+host-suffix, momo5188.com, proxy
+host-suffix, momomall.com.tw, proxy
+host-suffix, momoshop.com.tw, proxy

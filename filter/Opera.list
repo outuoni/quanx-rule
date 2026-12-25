@@ -1,0 +1,23 @@
+# Opera - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 1npq4.tk, proxy
+host-suffix, coastbyopera.com, proxy
+host-suffix, gamingbrowsers.com, proxy
+host-suffix, opera-api.com, proxy
+host-suffix, opera-api2.com, proxy
+host-suffix, opera-browser.com, proxy
+host-suffix, opera-mini.net, proxy
+host-suffix, opera.com, proxy
+host-suffix, opera.software, proxy
+host-suffix, operacdn.com, proxy
+host-suffix, operagx.com, proxy
+host-suffix, operasoftware.com, proxy
+host-suffix, otvs.tv, proxy
+host-suffix, xn--cer18jcpe41t.com, proxy
+ip-cidr, 141.0.8.0/21, proxy
+ip-cidr, 185.26.180.0/22, proxy
+ip-cidr, 195.189.142.0/23, proxy
+ip-cidr, 37.228.104.0/21, proxy
+ip-cidr, 77.111.244.0/22, proxy
+ip-cidr, 82.145.208.0/20, proxy
+ip-cidr, 91.203.97.0/24, proxy
+ip6-cidr, 2001:4c28::/32, proxy

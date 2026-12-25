@@ -1,0 +1,6 @@
+# Keep - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, calorietech.com, proxy
+host-suffix, gotokeep.com, proxy
+host-suffix, keep.com, proxy
+host-suffix, keep.com.cn, proxy
+host-suffix, keepcdn.com, proxy

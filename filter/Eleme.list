@@ -1,0 +1,14 @@
+# Eleme - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ele.me, proxy
+host-suffix, ele.to, proxy
+host-suffix, eleme.cn, proxy
+host-suffix, eleme.com.cn, proxy
+host-suffix, eleme.io, proxy
+host-suffix, elemecdn.cn, proxy
+host-suffix, elemecdn.com, proxy
+host-suffix, elenet.me, proxy
+host-suffix, fengniaopaotui.cn, proxy
+host-suffix, fengniaozhongbao.cn, proxy
+host-suffix, xingxuanwaimai.com, proxy
+host-suffix, xyzele.com, proxy
+host-suffix, youcaishop.cn, proxy

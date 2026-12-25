@@ -1,0 +1,17 @@
+# NYTimes - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, d1f1eryiqyjs0r.cloudfront.net, proxy
+host-suffix, d3lar09xbwlsge.cloudfront.net, proxy
+host-suffix, d3q1qj9jzsu8nw.cloudfront.net, proxy
+host-suffix, dc8xl0ndzn2cb.cloudfront.net, proxy
+host-suffix, nyt.com, proxy
+host-suffix, nyt.net, proxy
+host-suffix, nytchina.com, proxy
+host-suffix, nytcn.me, proxy
+host-suffix, nytco.com, proxy
+host-suffix, nyti.ms, proxy
+host-suffix, nytimes.com, proxy
+host-suffix, nytimg.com, proxy
+host-suffix, nytlog.com, proxy
+host-suffix, nytstyle.com, proxy
+host-suffix, timestalks.com, proxy
+host-suffix, tynt.com, proxy

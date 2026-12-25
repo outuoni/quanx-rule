@@ -1,0 +1,21 @@
+# HBOAsia - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, 44wilhpljf.execute-api.ap-southeast-1.amazonaws.com, proxy
+host, bcbolthboa-a.akamaihd.net, proxy
+host, cf-images.ap-southeast-1.prod.boltdns.net, proxy
+host, dai3fd1oh325y.cloudfront.net, proxy
+host, hboasia1-i.akamaihd.net, proxy
+host, hboasia2-i.akamaihd.net, proxy
+host, hboasia3-i.akamaihd.net, proxy
+host, hboasia4-i.akamaihd.net, proxy
+host, hboasia5-i.akamaihd.net, proxy
+host, hboasialive.akamaized.net, proxy
+host, hbogoprod-vod.akamaized.net, proxy
+host, hbolb.onwardsmg.com, proxy
+host, hbounify-prod.evergent.com, proxy
+host, players.brightcove.net, proxy
+host, s3-ap-southeast-1.amazonaws.com, proxy
+host, wmff.warnermediacdn.com, proxy
+host-suffix, hbogoasia.com, proxy
+host-suffix, hbogoasia.hk, proxy
+host-keyword, .hbogoasia., proxy
+user-agent, HBO%20GO%20PROD*, proxy

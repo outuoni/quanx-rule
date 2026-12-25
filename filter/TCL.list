@@ -1,0 +1,8 @@
+# TCL - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, alcatel-home.com, proxy
+host-suffix, alcatelmobile.com, proxy
+host-suffix, blackberry.com, proxy
+host-suffix, hmeng.cn, proxy
+host-suffix, hmeng.net.cn, proxy
+host-suffix, tcl.com, proxy
+host-suffix, tcl.com.cn, proxy

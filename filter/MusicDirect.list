@@ -1,0 +1,10 @@
+# MusicDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, qmusic.cn, proxy
+host-suffix, qqmusic.com, proxy
+host-suffix, kgmusic.com, proxy
+host-suffix, kwmusic.com, proxy
+host-suffix, wav.tv, proxy
+host-suffix, music.migu.cn, proxy
+host-suffix, migu.cn, proxy
+host-suffix, flac.com, proxy
+host-suffix, sqtw.com, proxy

@@ -1,0 +1,21 @@
+# HuanJu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 5253.com, proxy
+host-suffix, blogchina.org, proxy
+host-suffix, c19ce66ff87253fdda68740edcb7ce3b.v.smtcdns.net, proxy
+host-suffix, chinaduo.com, proxy
+host-suffix, duowan.cn, proxy
+host-suffix, duowan.com, proxy
+host-suffix, duowan.com.cn, proxy
+host-suffix, dwstatic.com, proxy
+host-suffix, hiido.cn, proxy
+host-suffix, hiido.com, proxy
+host-suffix, hiido.net, proxy
+host-suffix, huanju.cn, proxy
+host-suffix, huanju.net, proxy
+host-suffix, huanjuyun.com, proxy
+host-suffix, yy.com, proxy
+host-suffix, yy.com.cn, proxy
+host-suffix, yyclouds.com, proxy
+host-suffix, yygamedev.com, proxy
+host-suffix, yystatic.com, proxy
+host-suffix, zhiniu8.com, proxy

@@ -1,0 +1,5 @@
+# Collabora - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, collabora.co.uk, proxy
+host-suffix, collabora.com, proxy
+host-suffix, collabora.org, proxy
+host-suffix, collaboraoffice.com, proxy

@@ -1,0 +1,19 @@
+# SecurityCamera - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, dahuayunlian.com, proxy
+host-suffix, dolynk.com, proxy
+host-suffix, dahuatech.com, proxy
+host-suffix, dahuasecurity.com, proxy
+host-suffix, easy4ip.com, proxy
+host-suffix, easy4ipcloud.com, proxy
+host-suffix, lechange.cn, proxy
+host-suffix, lechange.com, proxy
+host-keyword, dahua, proxy
+host-suffix, mercurycom.com.cn, proxy
+host-suffix, mercurycloud.com.cn, proxy
+host-suffix, melogin.cn, proxy
+host-suffix, tplinkcloud.com.cn, proxy
+host-keyword, mercury, proxy
+host-suffix, andmu.cn, proxy
+host-suffix, 10086.cn, proxy
+host-suffix, cmvideo.cn, proxy
+host-keyword, qianliyan, proxy

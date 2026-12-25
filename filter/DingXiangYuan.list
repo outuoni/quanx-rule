@@ -1,0 +1,17 @@
+# DingXiangYuan - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 0dxy.cn, proxy
+host-suffix, biomart.cn, proxy
+host-suffix, centerwatch.cn, proxy
+host-suffix, crou.cn, proxy
+host-suffix, dxy.cn, proxy
+host-suffix, dxy.com, proxy
+host-suffix, dxy.me, proxy
+host-suffix, dxy.net, proxy
+host-suffix, dxycdn.com, proxy
+host-suffix, dxyer.cn, proxy
+host-suffix, dxyer.com, proxy
+host-suffix, guanlannet.com, proxy
+host-suffix, jobmd.cn, proxy
+host-suffix, linkmed.com.cn, proxy
+host-suffix, mdnews.cn, proxy
+host-suffix, pubmed.cn, proxy

@@ -1,0 +1,15 @@
+# BrightCove - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bcove.video, proxy
+host-suffix, bcovlive-a.akamaihd.net, proxy
+host-suffix, bcovlive.io, proxy
+host-suffix, bcsecure01-a.akamaihd.net, proxy
+host-suffix, bcvp0rtal.com, proxy
+host-suffix, boltdns.net, proxy
+host-suffix, brightcove.com, proxy
+host-suffix, brightcove.imgix.net, proxy
+host-suffix, brightcove.net, proxy
+host-suffix, brightcove.services, proxy
+host-suffix, brightcovecdn.com, proxy
+host-suffix, videojs.com, proxy
+host-suffix, zencdn.net, proxy
+host-suffix, zencoder.com, proxy

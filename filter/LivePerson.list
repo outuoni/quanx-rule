@@ -1,0 +1,4 @@
+# LivePerson - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, liveperson.com, proxy
+host-suffix, liveperson.net, proxy
+host-suffix, lpsnmedia.net, proxy

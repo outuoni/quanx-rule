@@ -1,0 +1,8 @@
+# Sectigo - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, enterprisessl.com, proxy
+host-suffix, hackerguardian.com, proxy
+host-suffix, instantssl.com, proxy
+host-suffix, optimumssl.com, proxy
+host-suffix, positivessl.com, proxy
+host-suffix, sectigo.com, proxy
+host-suffix, usertrust.com, proxy

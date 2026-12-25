@@ -1,0 +1,5 @@
+# SMG - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, cptn.tv, proxy
+host-suffix, sava.sh.cn, proxy
+host-suffix, smg.cn, proxy
+host-suffix, smg.sh.cn, proxy

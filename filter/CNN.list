@@ -1,0 +1,7 @@
+# CNN - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, cnn.com, proxy
+host-suffix, cnn.io, proxy
+host-suffix, cnn.it, proxy
+host-suffix, cnnarabic.com, proxy
+host-suffix, cnnlabs.com, proxy
+host-suffix, cnnmoney.ch, proxy

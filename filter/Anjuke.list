@@ -1,0 +1,8 @@
+# Anjuke - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, aifang.com, proxy
+host-suffix, aifcdn.com, proxy
+host-suffix, ajkinclude.com, proxy
+host-suffix, anjuke.cn, proxy
+host-suffix, anjuke.com, proxy
+host-suffix, anjukestatic.com, proxy
+host-suffix, jikejia.cn, proxy

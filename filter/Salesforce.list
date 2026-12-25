@@ -1,0 +1,14 @@
+# Salesforce - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, force.com, proxy
+host-suffix, heroku.com, proxy
+host-suffix, herokuapp.com, proxy
+host-suffix, herokucdn.com, proxy
+host-suffix, mulesoft.com, proxy
+host-suffix, salesforce.com, proxy
+host-suffix, salesforce.org, proxy
+host-suffix, salesforceliveagent.com, proxy
+host-suffix, sfdcdigital.com, proxy
+host-suffix, sfdcstatic.com, proxy
+host-suffix, tableau.com, proxy
+host-suffix, trailblazer.me, proxy
+host-suffix, trailhead.com, proxy

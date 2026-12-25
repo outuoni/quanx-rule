@@ -1,0 +1,5 @@
+# 6park - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 6park.com, proxy
+host-suffix, 6parkbbs.com, proxy
+host-suffix, 6parknews.com, proxy
+host-suffix, cool18.com, proxy

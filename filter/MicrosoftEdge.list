@@ -1,0 +1,5 @@
+# MicrosoftEdge - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, edge.activity.windows.com, proxy
+host, edge.microsoft.com, proxy
+host, iecvlist.microsoft.com, proxy
+host, msedge.api.cdp.microsoft.com, proxy

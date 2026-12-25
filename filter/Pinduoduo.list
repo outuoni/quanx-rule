@@ -1,0 +1,4 @@
+# Pinduoduo - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, pddpic.com, proxy
+host-suffix, pinduoduo.com, proxy
+host-suffix, yangkeduo.com, proxy

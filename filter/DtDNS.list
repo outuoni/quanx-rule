@@ -1,0 +1,18 @@
+# DtDNS - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 3d-game.com, proxy
+host-suffix, 4irc.com, proxy
+host-suffix, b0ne.com, proxy
+host-suffix, chatnook.com, proxy
+host-suffix, darktech.org, proxy
+host-suffix, deaftone.com, proxy
+host-suffix, dtdns.com, proxy
+host-suffix, dtdns.net, proxy
+host-suffix, effers.com, proxy
+host-suffix, etowns.net, proxy
+host-suffix, etowns.org, proxy
+host-suffix, flnet.org, proxy
+host-suffix, gotgeeks.com, proxy
+host-suffix, scieron.com, proxy
+host-suffix, slyip.com, proxy
+host-suffix, slyip.net, proxy
+host-suffix, suroot.com, proxy

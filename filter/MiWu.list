@@ -1,0 +1,4 @@
+# MiWu - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, miiiw.cn, proxy
+host-suffix, miiiw.com, proxy
+host-suffix, miiiw.net, proxy

@@ -1,0 +1,6 @@
+# ShangHaiJuXiao - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, bubuying.net, proxy
+host-suffix, kuaishuru.net, proxy
+host-suffix, mdvdns.com, proxy
+host-suffix, mediav.com, proxy
+host-suffix, mvad.com, proxy

@@ -1,0 +1,18 @@
+# ZhiYinManKe - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 51kanmanhua.com, proxy
+host-suffix, mkdata.top, proxy
+host-suffix, mkpush.com, proxy
+host-suffix, mkzcdn.com, proxy
+host-suffix, mkzhan.cn, proxy
+host-suffix, mkzhan.com, proxy
+host-suffix, mkzhan.com.cn, proxy
+host-suffix, mkzhan.net, proxy
+host-suffix, xiaomingtaiji.cc, proxy
+host-suffix, xiaomingtaiji.cn, proxy
+host-suffix, xiaomingtaiji.com, proxy
+host-suffix, xiaomingtaiji.com.cn, proxy
+host-suffix, xiaomingtaiji.net, proxy
+host-suffix, xiaoshuohui.com.cn, proxy
+host-suffix, xiaoshuohui.net, proxy
+host-suffix, zymk.cn, proxy
+host-suffix, zymkcdn.com, proxy

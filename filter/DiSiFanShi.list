@@ -1,0 +1,5 @@
+# DiSiFanShi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 4paradigm.com, proxy
+host-suffix, aihero100.com, proxy
+host-suffix, tuijianxitong.cn, proxy
+host-suffix, v1zhushou.com, proxy

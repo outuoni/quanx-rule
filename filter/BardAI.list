@@ -1,0 +1,11 @@
+# BardAI - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, ai.google.dev, proxy
+host, alkalimakersuite-pa.clients6.google.com, proxy
+host, generativelanguage.googleapis.com, proxy
+host, makersuite.google.com, proxy
+host-suffix, bard.google.com, proxy
+host-suffix, deepmind.com, proxy
+host-suffix, deepmind.google, proxy
+host-suffix, gemini.google.com, proxy
+host-suffix, generativeai.google, proxy
+host-suffix, proactivebackend-pa.googleapis.com, proxy

@@ -1,0 +1,7 @@
+# HKBN - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, csifund.org, proxy
+host-suffix, hkbn.com.hk, proxy
+host-suffix, hkbn.net, proxy
+host-suffix, hkbnes.net, proxy
+host-suffix, jos.com, proxy
+host-suffix, speedtest.com.hk, proxy

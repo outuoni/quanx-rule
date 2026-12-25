@@ -1,0 +1,5 @@
+# Gog - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, gog.salesmanago.com, proxy
+host-suffix, gog-statics.com, proxy
+host-suffix, gog.com, proxy
+host-suffix, gog.qtlglb.com, proxy

@@ -1,0 +1,9 @@
+# Reddit - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, redd.it, proxy
+host-suffix, reddit.com, proxy
+host-suffix, redditmail.com, proxy
+host-suffix, redditmedia.com, proxy
+host-suffix, redditstatic.com, proxy
+host-suffix, reddituploads.com, proxy
+host-suffix, reddituploads.com.cdn-cf.behance.net, proxy
+host-suffix, reddituploads.com.cdn-cf.dropbox.com, proxy

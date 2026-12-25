@@ -1,0 +1,11 @@
+# SouFang - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, fang.com, proxy
+host-suffix, hkproperty.com, proxy
+host-suffix, houselight.cn, proxy
+host-suffix, nree.cn, proxy
+host-suffix, soufun.com, proxy
+host-suffix, soufun.com.cn, proxy
+host-suffix, soufunimg.com, proxy
+host-suffix, txsf.com, proxy
+host-suffix, villachina.com, proxy
+host-suffix, villachina.com.cn, proxy

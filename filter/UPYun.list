@@ -1,0 +1,17 @@
+# UPYun - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, aicdn.com, proxy
+host-suffix, aicdn2.com, proxy
+host-suffix, aicdn3.com, proxy
+host-suffix, aicdn4.com, proxy
+host-suffix, aicdn5.com, proxy
+host-suffix, authbus.com, proxy
+host-suffix, oncdp.com, proxy
+host-suffix, shangketang.com, proxy
+host-suffix, shangzhibo.tv, proxy
+host-suffix, sktcdn.com, proxy
+host-suffix, upai.com, proxy
+host-suffix, upaiyun.com, proxy
+host-suffix, upcdn.net, proxy
+host-suffix, upyun.com, proxy
+host-suffix, yupoo.com, proxy
+host-suffix, zhidian-inc.cn, proxy

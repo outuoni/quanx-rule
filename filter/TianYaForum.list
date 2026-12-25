@@ -1,0 +1,14 @@
+# TianYaForum - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, gz12301.com, proxy
+host-suffix, hainan.com, proxy
+host-suffix, hainan.net, proxy
+host-suffix, hi114.cn, proxy
+host-suffix, hibusiness.com, proxy
+host-suffix, hifortune.net, proxy
+host-suffix, laibafile.cn, proxy
+host-suffix, tianya.cn, proxy
+host-suffix, tianya.com.cn, proxy
+host-suffix, tianyablog.com, proxy
+host-suffix, tianyaclub.com, proxy
+host-suffix, tianyaui.com, proxy
+host-suffix, tysurl.com, proxy

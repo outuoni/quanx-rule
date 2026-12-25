@@ -1,0 +1,19 @@
+# Rakuten - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ebates.com, proxy
+host-suffix, infoseek.co.jp, proxy
+host-suffix, o50.jp, proxy
+host-suffix, r10.to, proxy
+host-suffix, r10s.com, proxy
+host-suffix, r10s.jp, proxy
+host-suffix, rakuten-static.com, proxy
+host-suffix, rakuten.ca, proxy
+host-suffix, rakuten.co.jp, proxy
+host-suffix, rakuten.com, proxy
+host-suffix, rakuten.com.tw, proxy
+host-suffix, rakuten.ne.jp, proxy
+host-suffix, rakuten.tw, proxy
+host-suffix, rclon.com, proxy
+host-suffix, rebates.jp, proxy
+host-suffix, showtime.co.jp, proxy
+host-suffix, viber.co.jp, proxy
+host-suffix, viber.com, proxy

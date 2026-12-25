@@ -1,0 +1,15 @@
+# BaiduDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, baidu.com, proxy
+host-suffix, baidubcr.com, proxy
+host-suffix, baiducontent.com, proxy
+host-suffix, baidupcs.com, proxy
+host-suffix, bdimg.com, proxy
+host-suffix, bdstatic.com, proxy
+host-suffix, duoshuo.com, proxy
+host-suffix, hao123.com, proxy
+host-suffix, erbao.com, proxy
+host-suffix, xmcdn.com, proxy
+host-suffix, duapps.com, proxy
+host-suffix, duiba.com.cn, proxy
+host-suffix, duzhe.net, proxy
+host-suffix, haokan.com, proxy

@@ -1,0 +1,6 @@
+# Buypass - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, buypass-ssl.com, proxy
+host-suffix, buypass.com, proxy
+host-suffix, buypass.no, proxy
+host-suffix, buypass.se, proxy
+host-suffix, minid.no, proxy

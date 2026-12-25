@@ -1,0 +1,13 @@
+# AntPayDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, alipay.com, proxy
+host-suffix, alipayobjects.com, proxy
+host-suffix, antfin.com, proxy
+host-suffix, antgroup.com, proxy
+host-suffix, mybank.cn, proxy
+host-suffix, zhbao.com, proxy
+host-suffix, yuebao.com, proxy
+host-suffix, zhimacredit.com, proxy
+host-suffix, jiebei.com, proxy
+host-suffix, huabei.com, proxy
+host-suffix, antfortune.com, proxy
+host-suffix, ele.me, proxy

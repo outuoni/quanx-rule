@@ -1,0 +1,18 @@
+# ZhongWeiShiJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, afdvr.cc, proxy
+host-suffix, aiwei365.com.cn, proxy
+host-suffix, aiwei365.net.cn, proxy
+host-suffix, cloudsee.com, proxy
+host-suffix, cloudsee.net, proxy
+host-suffix, cloudseetech.com, proxy
+host-suffix, jovcloud.com, proxy
+host-suffix, jovetech.cn, proxy
+host-suffix, jovetech.com, proxy
+host-suffix, jovision.cn, proxy
+host-suffix, jovision.com, proxy
+host-suffix, jovisionai.com, proxy
+host-suffix, jovmall.com, proxy
+host-suffix, nvsip.com, proxy
+host-suffix, soovvi.com, proxy
+host-suffix, sunywo.com, proxy
+host-suffix, xunvision.com, proxy

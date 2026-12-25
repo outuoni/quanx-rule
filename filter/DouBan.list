@@ -1,0 +1,4 @@
+# DouBan - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, douban.com, proxy
+host-suffix, douban.fm, proxy
+host-suffix, doubanio.com, proxy

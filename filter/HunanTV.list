@@ -1,0 +1,9 @@
+# HunanTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, hifuntv.com, proxy
+host-suffix, hitv.com, proxy
+host-suffix, hunaniptv.com, proxy
+host-suffix, hunantv.com, proxy
+host-suffix, imgo.tv, proxy
+host-suffix, mgtv.com, proxy
+host-suffix, tazai.com, proxy
+user-agent, MGTV*, proxy

@@ -1,0 +1,13 @@
+# JueJin - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, b-gold-cdn.xitu.io, proxy
+host-suffix, juejin.im, proxy
+host-suffix, mirror-gold-cdn.xitu.io, proxy
+host-suffix, p1-juejin.byteimg.com, proxy
+host-suffix, p2-juejin.byteimg.com, proxy
+host-suffix, p3-juejin.byteimg.com, proxy
+host-suffix, p4-juejin.byteimg.com, proxy
+host-suffix, p5-juejin.byteimg.com, proxy
+host-suffix, p6-juejin.byteimg.com, proxy
+host-suffix, p7-juejin.byteimg.com, proxy
+host-suffix, p8-juejin.byteimg.com, proxy
+host-suffix, p9-juejin.byteimg.com, proxy

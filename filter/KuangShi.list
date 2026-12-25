@@ -1,0 +1,26 @@
+# KuangShi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, brainplusplus.com.cn, proxy
+host-suffix, brainpp.cn, proxy
+host-suffix, datafun.vip, proxy
+host-suffix, face-plus-plus.com, proxy
+host-suffix, faceid.com, proxy
+host-suffix, faceplusplus.com, proxy
+host-suffix, faceplusplus.com.cn, proxy
+host-suffix, imageplusplus.cn, proxy
+host-suffix, imageplusplus.com, proxy
+host-suffix, imageplusplus.com.cn, proxy
+host-suffix, imageplusplus.net, proxy
+host-suffix, kaolacam.net, proxy
+host-suffix, koalacam.net, proxy
+host-suffix, kuangshitech.com, proxy
+host-suffix, megcup.com, proxy
+host-suffix, megvii-inc.com, proxy
+host-suffix, megvii.com, proxy
+host-suffix, visionhacker.com, proxy
+host-suffix, xcyuntech.cn, proxy
+host-suffix, xiaodaijl.com, proxy
+host-suffix, xlsdn.cn, proxy
+host-suffix, xlsdn.com, proxy
+host-suffix, yuesuoping.com, proxy
+ip-cidr, 114.98.177.194/31, proxy
+ip-cidr, 114.98.177.196/32, proxy

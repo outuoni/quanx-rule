@@ -1,0 +1,8 @@
+# Embl - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ebi.ac.uk, proxy
+host-suffix, embl-hamburg.de, proxy
+host-suffix, embl.de, proxy
+host-suffix, embl.fr, proxy
+host-suffix, embl.it, proxy
+host-suffix, embl.org, proxy
+host-suffix, emblstatic.net, proxy

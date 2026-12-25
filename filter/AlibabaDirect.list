@@ -1,0 +1,15 @@
+# AlibabaDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, taobao.com, proxy
+host-suffix, tmall.com, proxy
+host-suffix, tmall.hk, proxy
+host-suffix, taobaocdn.com, proxy
+host-suffix, tb.cn, proxy
+host-suffix, aliyun.com, proxy
+host-suffix, aliyuncs.com, proxy
+host-suffix, alicdn.com, proxy
+host-suffix, alicloudccp.com, proxy
+host-suffix, alibaba.com, proxy
+host-suffix, alibabagroup.com, proxy
+host-suffix, aliexpress.com, proxy
+host-suffix, 1688.com, proxy
+host-suffix, kuailiu.com, proxy

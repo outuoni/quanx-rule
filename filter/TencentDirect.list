@@ -1,0 +1,16 @@
+# TencentDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, tencent.com, proxy
+host-suffix, qq.com, proxy
+host-suffix, weixin.com, proxy
+host-suffix, wechat.com, proxy
+host-suffix, wechatimg.com, proxy
+host-suffix, tenpay.com, proxy
+host-suffix, foxmail.com, proxy
+host-suffix, qqimg.com, proxy
+host-suffix, gtimg.com, proxy
+host-suffix, qlogo.cn, proxy
+host-suffix, qzone.cn, proxy
+host-suffix, appswe.tn, proxy
+host-suffix, weiyun.com, proxy
+host-suffix, vqq.com, proxy
+host-suffix, myapp.com, proxy

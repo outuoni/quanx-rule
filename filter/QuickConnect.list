@@ -1,0 +1,7 @@
+# QuickConnect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, account.synology.com, proxy
+host, global.quickconnect.cn, proxy
+host, sns.synology.com, proxy
+host-suffix, download.synology.com, proxy
+host-suffix, quickconnect.com, proxy
+host-suffix, quickconnect.to, proxy

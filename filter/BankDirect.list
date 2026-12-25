@@ -1,0 +1,12 @@
+# BankDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, icbc.com.cn, proxy
+host-suffix, ceb.com, proxy
+host-suffix, boc.cn, proxy
+host-suffix, ccb.com, proxy
+host-suffix, bocom.com, proxy
+host-suffix, cmbchina.com, proxy
+host-suffix, cmbchina.com.cn, proxy
+host-suffix, spdb.com.cn, proxy
+host-suffix, cmcc.com, proxy
+host-suffix, pbccrc.org.cn, proxy
+host-suffix, pbcccrc.com, proxy

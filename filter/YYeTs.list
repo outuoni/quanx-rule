@@ -1,0 +1,22 @@
+# YYeTs - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, got001.com, proxy
+host-suffix, got002.com, proxy
+host-suffix, jstucdn.com, proxy
+host-suffix, p4pfile.com, proxy
+host-suffix, playcvn.com, proxy
+host-suffix, rrys.tv, proxy
+host-suffix, rrys2019.com, proxy
+host-suffix, rrys2020.com, proxy
+host-suffix, rrysapp.com, proxy
+host-suffix, yyets.com, proxy
+host-suffix, zimuzu.com, proxy
+host-suffix, zimuzu.io, proxy
+host-suffix, zimuzu.tv, proxy
+host-suffix, zmz001.com, proxy
+host-suffix, zmz002.com, proxy
+host-suffix, zmz003.com, proxy
+host-suffix, zmz004.com, proxy
+host-suffix, zmz2019.com, proxy
+host-suffix, zmzapi.com, proxy
+host-suffix, zmzapi.net, proxy
+host-suffix, zmzfile.com, proxy

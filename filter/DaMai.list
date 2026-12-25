@@ -1,0 +1,12 @@
+# DaMai - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, baotoo.com, proxy
+host-suffix, damai.cn, proxy
+host-suffix, damaicdn.cn, proxy
+host-suffix, dmcdn.cn, proxy
+host-suffix, jtwsm.cn, proxy
+host-suffix, maikr.com, proxy
+host-suffix, maitix.com, proxy
+host-suffix, maitix.net, proxy
+host-suffix, piao.com.cn, proxy
+host-suffix, piaogroup.com, proxy
+host-suffix, yanchupiaojia.com, proxy

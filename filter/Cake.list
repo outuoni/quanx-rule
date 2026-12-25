@@ -1,0 +1,8 @@
+# Cake - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, d1koerlbtsmkf8.cloudfront.net, proxy
+host, d31wl6mro6753i.cloudfront.net, proxy
+host, static-mycake.pstatic.net, proxy
+host, vstatic-mycake.pstatic.net, proxy
+host-suffix, cake.day, proxy
+host-suffix, cakeapp.me, proxy
+host-suffix, mycake.me, proxy

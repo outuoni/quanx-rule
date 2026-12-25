@@ -1,0 +1,27 @@
+# WangXinKeJi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, 0101cdn.com, proxy
+host-suffix, hiveshared.com, proxy
+host-suffix, ionecloud.cn, proxy
+host-suffix, kuiniuca.com, proxy
+host-suffix, miuapp.com.cn, proxy
+host-suffix, onething.net, proxy
+host-suffix, onethingc.com, proxy
+host-suffix, onethingcloud.cn, proxy
+host-suffix, onethingcloud.com, proxy
+host-suffix, onethingd.com, proxy
+host-suffix, onethingn.com, proxy
+host-suffix, onethingpcs.com, proxy
+host-suffix, onethingtech.com.cn, proxy
+host-suffix, onethingtech.net, proxy
+host-suffix, peiluyou.com, proxy
+host-suffix, seekr.com.cn, proxy
+host-suffix, uhabo.com, proxy
+host-suffix, walk-live.com, proxy
+host-suffix, wezhibo.net, proxy
+host-suffix, wezhibo.tv, proxy
+host-suffix, wzhibo.net, proxy
+host-suffix, wzhibo.tv, proxy
+host-suffix, xunleioa.com, proxy
+host-suffix, xycdn.com, proxy
+host-suffix, xycloud.com, proxy
+host-suffix, xylive.tv, proxy

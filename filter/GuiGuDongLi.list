@@ -1,0 +1,12 @@
+# GuiGuDongLi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, ciweekforum.com, proxy
+host-suffix, enet.com.cn, proxy
+host-suffix, enet16.cn, proxy
+host-suffix, enet16.com, proxy
+host-suffix, enet16.com.cn, proxy
+host-suffix, enet16.net, proxy
+host-suffix, enet369.com, proxy
+host-suffix, ezhu.cn, proxy
+host-suffix, ezhu.com, proxy
+host-suffix, mydor.com, proxy
+host-suffix, xingzhiheyi.com, proxy

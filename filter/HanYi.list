@@ -1,0 +1,10 @@
+# HanYi - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, hellofontpreview.oss-cn-beijing.aliyuncs.com, proxy
+host, hellowebfonts.oss-cn-beijing.aliyuncs.com, proxy
+host-suffix, fontstar.com.cn, proxy
+host-suffix, fontstudio.cn, proxy
+host-suffix, hanyi.com, proxy
+host-suffix, hanyi.com.cn, proxy
+host-suffix, hellowebfont.com, proxy
+host-suffix, ifont.cn, proxy
+host-suffix, joytype.com, proxy

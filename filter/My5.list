@@ -1,0 +1,5 @@
+# My5 - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host, d349g9zuie06uo.cloudfront.net, proxy
+host-suffix, channel5.com, proxy
+host-suffix, my5.tv, proxy
+user-agent, My5*, proxy

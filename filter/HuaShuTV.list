@@ -1,0 +1,7 @@
+# HuaShuTV - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
+host-suffix, hzcnc.com, proxy
+host-suffix, hzdtv.tv, proxy
+host-suffix, hzman.net, proxy
+host-suffix, wasu.cn, proxy
+host-suffix, wasu.tv, proxy
+host-suffix, wasumedia.cn, proxy
