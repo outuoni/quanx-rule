@@ -1,0 +1,50 @@
+name: Convert Loon Rules
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Convert loon-rule LSR to QuanX list
+        run: |
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/outuoni/loon-rule.git /tmp/loon
+          cd /tmp/loon && git sparse-checkout set rule
+          cd $GITHUB_WORKSPACE
+          python3 - <<'PY'
+          import os, glob
+          mapping={'DOMAIN':'host','DOMAIN-SUFFIX':'host-suffix','DOMAIN-KEYWORD':'host-keyword','IP-CIDR':'ip-cidr','IP-CIDR6':'ip6-cidr','IP-ASN':'ip-asn','USER-AGENT':'user-agent','URL-REGEX':'url-regex','GEOIP':'geoip'}
+          os.makedirs('filter',exist_ok=True)
+          index=[]
+          total=0
+          for src in sorted(glob.glob('/tmp/loon/rule/*.lsr')):
+              name=os.path.splitext(os.path.basename(src))[0]
+              out=[]
+              for line in open(src,encoding='utf-8',errors='ignore'):
+                  line=line.strip()
+                  if not line or line.startswith('#'):
+                      continue
+                  parts=line.split(',')
+                  typ=parts[0].strip()
+                  if typ not in mapping or len(parts)<2:
+                      continue
+                  val=','.join(parts[1:]).replace(',no-resolve','').strip()
+                  out.append(f"{mapping[typ]}, {val}, proxy")
+              with open(f'filter/{name}.list','w',encoding='utf-8') as f:
+                  f.write(f"# {name} - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）\n")
+                  f.write('\n'.join(out)+'\n')
+              index.append((name,len(out)))
+              total+=len(out)
+          with open('filter/README.md','w',encoding='utf-8') as f:
+              f.write(f"# Quantumult X 分流规则\n\n共 {len(index)} 个规则集、{total} 条，转换自 loon-rule，引用时 force-policy 自选策略。\n\n")
+              for name,count in index:
+                  f.write(f"- [{name}](https://raw.githubusercontent.com/outuoni/quanx-rule/main/filter/{name}.list)（{count} 条）\n")
+          print(len(index),total)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add filter
+          git diff --cached --quiet || git commit -m "Convert 692 loon-rule LSR to QuanX filter lists"
+          git push
