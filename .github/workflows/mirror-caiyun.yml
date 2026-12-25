@@ -1,0 +1,21 @@
+name: Mirror CaiYun
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror CaiYun files
+        run: |
+          mkdir -p rewrite scripts filter/split/partC
+          curl -L -o rewrite/CaiYun.snippet https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun.qx.rewrite.conf
+          curl -L -o scripts/caiyun_ad.js https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js
+          curl -L -o filter/split/partC/CaiYunAd.list https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun.qx.adreject.list
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/CaiYun.snippet scripts/caiyun_ad.js filter/split/partC/CaiYunAd.list
+          git diff --cached --quiet || git commit -m "Mirror CaiYun files"
+          git push
