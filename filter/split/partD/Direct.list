@@ -231,3 +231,9 @@ host-keyword, weather-adge.apple.com, proxy
 host-keyword, weather-edge.apple.com, proxy
 host-keyword, westlawchina, proxy
 user-agent, %E8%BF%85%E9%9B%B7, proxy
+host-suffix, umiwi.com, proxy
+host-suffix, bilivideo.cn, proxy
+host-suffix, bilivideo.com, proxy
+host-suffix, dns.weixin.qq.com.cn, proxy
+host-suffix, dns.weixin.qq.com, proxy
+host-suffix, stats.qiumibao.com, proxy
