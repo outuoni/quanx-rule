@@ -1,0 +1,18 @@
+name: Fix CaiYun
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fix CaiYun script URL
+        run: |
+          sed -i 's|https://raw.githubusercontent.com/yang7758258/ohhh_QL-Script/main/caiyun_ad.js|https://raw.githubusercontent.com/outuoni/quanx-rule/main/scripts/caiyun_ad.js|g' rewrite/CaiYun.snippet
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/CaiYun.snippet
+          git diff --cached --quiet || git commit -m "Fix CaiYun script URL"
+          git push
