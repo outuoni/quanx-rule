@@ -1,0 +1,21 @@
+name: Mirror Rewrite
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror rewrite files
+        run: |
+          mkdir -p rewrite
+          curl -L -o rewrite/SubStore.snippet https://raw.githubusercontent.com/sub-store-org/Sub-Store/master/config/QX.snippet
+          curl -L -o rewrite/BoxJS.snippet https://raw.githubusercontent.com/chavyleung/scripts/master/box/rewrite/boxjs.rewrite.quanx.conf
+          curl -L -o rewrite/HTTPDNS.snippet https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/snippet/HTTPDNS.Block.snippet
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/SubStore.snippet rewrite/BoxJS.snippet rewrite/HTTPDNS.snippet
+          git diff --cached --quiet || git commit -m "Mirror rewrite files"
+          git push
