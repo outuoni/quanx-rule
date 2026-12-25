@@ -1,6 +1,6 @@
 // 节点纯净度（IPPure + thop）
 var opts = { policy: $environment.params };
-function get(url) { return $task.fetch({ url: url, opts: opts, timeout: 15000 }); }
+function get(url) { return $task.fetch({ url: url, opts: opts, timeout: 10000 }); }
 Promise.all([
   get("https://my.ippure.com/v1/info").then(r => JSON.parse(r.body)).catch(() => null),
   get("https://env.thop.ng/api/checker/inspect").then(r => JSON.parse(r.body)).catch(() => null)
