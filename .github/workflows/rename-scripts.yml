@@ -1,0 +1,26 @@
+name: Rename Scripts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename scripts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          ren() { if [ -f "scripts/$1" ]; then git mv "scripts/$1" "scripts/$2"; echo "renamed $1 -> $2"; else echo "skip $1 (not found)"; fi; }
+          ren resource-parser.js parser.js
+          ren geo_location.js geo.js
+          ren streaming-ui-check.js streaming.js
+          ren traffic-check.js traffic.js
+          ren NodeLinkCheck.js nodecheck.js
+          ren TieBa_signin.js tieba.js
+          ren Net_Speed.js speed.js
+          ren server-info-pure.js pure.js
+          ren IP_API.js ipapi.js
+          git diff --cached --quiet || git commit -m "Rename scripts"
+          git push
