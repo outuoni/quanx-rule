@@ -1,0 +1,50 @@
+name: Merge CaiYun
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Merge CaiYunWeather into CaiYun
+        run: |
+          python3 - <<'PY'
+          import re
+          dst='rewrite/CaiYun.snippet'
+          src='rewrite/CaiYunWeather.snippet'
+          dlines=open(dst).read().splitlines()
+          slines=open(src).read().splitlines()
+          hosts=[]
+          for l in dlines+slines:
+              m=re.match(r'\s*hostname\s*=\s*(.*)',l,re.I)
+              if m:
+                  for h in m.group(1).split(','):
+                      h=h.strip()
+                      if h and h not in hosts: hosts.append(h)
+          have={l.strip() for l in dlines}
+          extra=[]
+          for l in slines:
+              s=l.strip()
+              if s.startswith('^') and s not in have:
+                  extra.append(s); have.add(s)
+          out=[]; done=False
+          for l in dlines:
+              if re.match(r'\s*hostname\s*=',l,re.I):
+                  if not done and hosts:
+                      out.append('hostname = '+', '.join(hosts)); done=True
+                  continue
+              out.append(l)
+          while out and not out[-1].strip(): out.pop()
+          out.extend(extra)
+          if not done and hosts: out.append('hostname = '+', '.join(hosts))
+          open(dst,'w').write('\n'.join(out)+'\n')
+          print('added',len(extra),'hostnames',hosts)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add rewrite/CaiYun.snippet
+          git diff --cached --quiet || git commit -m "Merge CaiYunWeather into CaiYun"
+          git pull --rebase origin main
+          git push
