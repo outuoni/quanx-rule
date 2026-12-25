@@ -40,4 +40,6 @@
 
 [mitm]
 
-hostname = %APPEND% ad.cyapi.cn, adx.yuanqizhiguang.cn, api.yuanqizhiguang.cn, ssp.yg84.com, starplucker.cyapi.cn, wrapper.cyapi.cn
+hostname = %APPEND% ad.cyapi.cn, adx.yuanqizhiguang.cn, api.yuanqizhiguang.cn, ssp.yg84.com, starplucker.cyapi.cn, wrapper.cyapi.cn, api.caiyunapp.com
+^https?:\/\/api\.caiyunapp\.com\/v1\/activity url reject-dict
+^https:\/\/starplucker\.cyapi\.cn\/v3\/config\/cypage\/(home|home_activity)\/conditions\/local url reject-dict
