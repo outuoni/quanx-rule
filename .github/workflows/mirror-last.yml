@@ -1,0 +1,21 @@
+name: Mirror Last
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mirror last files
+        run: |
+          mkdir -p scripts
+          curl -L -o scripts/ui.json https://raw.githubusercontent.com/KOP-XIAO/QuantumultX/master/Scripts/UI-Action.json
+          curl -L -o scripts/ip-api.js https://raw.githubusercontent.com/deezertidal/QuantumultX-Rewrite/master/rewrite/ip-api.js
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/ui.json scripts/ip-api.js
+          git diff --cached --quiet || git commit -m "Mirror last files"
+          git pull --rebase origin main
+          git push
