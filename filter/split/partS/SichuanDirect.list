@@ -1,4 +1,3 @@
-# SichuanDirect - Quantumult X 分流规则（转换自 loon-rule，策略引用时 force-policy 自选）
 host-suffix, sichuan.com, proxy
 host-suffix, sc.chinaz.com, proxy
 host-suffix, sc10000.com, proxy
@@ -13,3 +12,14 @@ host-suffix, cdcb.cn, proxy
 host-suffix, cdcb.com, proxy
 host-suffix, sctv.com, proxy
 host-suffix, sichuancable.com, proxy
+host-suffix, 10086.com, proxy
+host-suffix, 10086.cn, proxy
+host-suffix, chinamobile.com, proxy
+host-suffix, 10010.com, proxy
+host-suffix, chinaunicom.com, proxy
+host-suffix, 10000.com, proxy
+host-suffix, 189.cn, proxy
+host-suffix, chinatelecom.com.cn, proxy
+host-suffix, 10099.com, proxy
+host-suffix, 10099.com.cn, proxy
+host-suffix, cbn.cn, proxy
