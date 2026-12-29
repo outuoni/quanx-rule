@@ -6,7 +6,7 @@ Quantumult X 分流规则、重写与脚本合集。分流规则按国内 / 国�
 
 | 类别 | 说明 | 入口 |
 | --- | --- | --- |
-| 分流规则 | 838 份 .list 分流规则，国内 420、国外 418，按类别排列，名称后带规则条数 | [查看分流索引](filter/README.md) |
+| 分流规则 | 838 份 .list 分流规则，国内 420、国外 418，按类别排列，名称后带规则条数 | [查看分流索引](rule/README.md) |
 | 重写 | 738 份 .snippet 重写，含去广告、解锁、净化等 | [查看重写索引](rewrite/README.md) |
 | 脚本 | 节点检测、纯净度、流媒体解锁等常用脚本 | [查看脚本](scripts/) |
 
@@ -19,6 +19,6 @@ Quantumult X 分流规则、重写与脚本合集。分流规则按国内 / 国�
 
 ## 目录结构
 
-- `filter/`：分流规则，文件按首字符分组在 `filter/split/partX/`，索引在 `filter/README.md`
+- `rule/`：分流规则，文件按首字符分组在 `rule/split/partX/`，索引在 `rule/README.md`
 - `rewrite/`：重写，文件按首字符分组在 `rewrite/split/partX/`，索引在 `rewrite/README.md`
 - `scripts/`：脚本
