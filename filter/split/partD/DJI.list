@@ -1,0 +1,13 @@
+# 大疆（DJI）- Quantumult X 分流规则
+# 共 10 条，按 App/网站实际使用场景整理；规则带 proxy 占位，引用时用 force-policy 自选策略（国内服务建议 direct，国外服务建议代理）
+
+host-suffix, dji.com, proxy
+host-suffix, dji.ink, proxy
+host-suffix, dji.net, proxy
+host-suffix, djicdn.com, proxy
+host-suffix, djigate.com, proxy
+host-suffix, djiits.com, proxy
+host-suffix, djiops.com, proxy
+host-suffix, djiservice.org, proxy
+host-suffix, robomaster.com, proxy
+host-suffix, skypixel.com, proxy

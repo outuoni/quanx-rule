@@ -1,0 +1,8 @@
+# 链家（Lianjia）- Quantumult X 分流规则
+# 共 5 条，按 App/网站实际使用场景整理；规则带 proxy 占位，引用时用 force-policy 自选策略（国内服务建议 direct，国外服务建议代理）
+
+host-suffix, beckyroom.com, proxy
+host-suffix, bkzhibo.com, proxy
+host-suffix, ke.com, proxy
+host-suffix, lianjia.com, proxy
+host-suffix, ljcdn.com, proxy
