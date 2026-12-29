@@ -1,0 +1,9 @@
+# Grok
+# Grok相关域名与服务，导入时自选策略，一般选代理，共7条
+host-suffix,grok.com,proxy
+host-suffix,grok.x.com,proxy
+host-suffix,grokbot.com,proxy
+host-suffix,grokipedia.com,proxy
+host-suffix,grokusercontent.com,proxy
+host-suffix,spacexsi.com,proxy
+host-suffix,x.ai,proxy

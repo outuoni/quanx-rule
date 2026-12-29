@@ -1,0 +1,6 @@
+# Madshi渲染
+# Madshi渲染相关域名与服务，导入时自选策略，一般选直连，共4条
+host-suffix,madshi.net,proxy
+host-suffix,madvr.com,proxy
+host-suffix,madvr.net,proxy
+host-suffix,madvrlabs.llc,proxy

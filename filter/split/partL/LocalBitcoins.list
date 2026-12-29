@@ -1,0 +1,4 @@
+# 比特币交易平台（LocalBitcoins）
+# 比特币交易平台（LocalBitcoins）相关域名与服务，导入时自选策略，一般选代理，共2条
+host-suffix,localbitcoins.com,proxy
+host-suffix,localbitcoinschain.com,proxy

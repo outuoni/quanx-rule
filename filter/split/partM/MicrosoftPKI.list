@@ -1,0 +1,8 @@
+# 微软证书
+# 微软证书相关域名与服务，导入时自选策略，一般选代理，共6条
+host,crl.microsoft.com,proxy
+host,mscrl.microsoft.com,proxy
+host,ocsp.microsoft.com,proxy
+host,oneocsp.microsoft.com,proxy
+host,www.microsoft.com,proxy
+host-suffix,msocsp.com,proxy

@@ -1,0 +1,4 @@
+# Polyv视频云
+# Polyv视频云相关域名与服务，导入时自选策略，一般选直连，共2条
+host-suffix,polyv.net,proxy
+host-suffix,videocc.net,proxy

@@ -1,0 +1,9 @@
+# 墨迹天气（Moji）
+# 墨迹天气（Moji）相关域名与服务，导入时自选策略，一般选直连，共7条
+host-suffix,ad.api.moji.com,proxy
+host-suffix,airnut.com,proxy
+host-suffix,moji.com,proxy
+host-suffix,moji001.com,proxy
+host-suffix,moji002.com,proxy
+host-suffix,mojicdn.com,proxy
+host-suffix,mojichina.com,proxy

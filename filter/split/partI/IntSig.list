@@ -1,0 +1,7 @@
+# 合合信息
+# 合合信息相关域名与服务，导入时自选策略，一般选直连，共5条
+host-suffix,camcard.com,proxy
+host-suffix,camscanner.com,proxy
+host-suffix,intsig.com,proxy
+host-suffix,intsig.net,proxy
+host-suffix,qixin.com,proxy

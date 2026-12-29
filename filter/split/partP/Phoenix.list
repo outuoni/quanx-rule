@@ -1,0 +1,8 @@
+# 凤凰网（Phoenix）
+# 凤凰网（Phoenix）相关域名与服务，导入时自选策略，一般选直连，共6条
+host-suffix,fengcx.com,proxy
+host-suffix,fengedu.com,proxy
+host-suffix,ifeng.com,proxy
+host-suffix,ifengimg.com,proxy
+host-suffix,ifengweekly.com,proxy
+host-suffix,phoenixcenter.cn,proxy

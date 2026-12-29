@@ -1,0 +1,4 @@
+# ProQuest学术
+# ProQuest学术相关域名与服务，导入时自选策略，一般选直连，共2条
+host-suffix,proquest.com,proxy
+host-suffix,serialssolutions.com,proxy

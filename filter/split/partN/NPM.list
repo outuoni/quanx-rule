@@ -1,0 +1,5 @@
+# NPM 包管理
+# NPM 包管理相关域名与服务，导入时自选策略，一般选直连，共3条
+host-suffix,npm.community,proxy
+host-suffix,npmjs.com,proxy
+host-suffix,npmjs.org,proxy

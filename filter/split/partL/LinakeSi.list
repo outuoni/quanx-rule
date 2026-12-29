@@ -1,0 +1,6 @@
+# 乐言科技（LinakeSi）
+# 乐言科技（LinakeSi）相关域名与服务，导入时自选策略，一般选直连，共4条
+host-suffix,heiyu.space,proxy
+host-suffix,lazycat.cloud,proxy
+host-suffix,linakesi.cn,proxy
+host-suffix,linakesi.com,proxy
