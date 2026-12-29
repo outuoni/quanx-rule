@@ -1,0 +1,37 @@
+name: tmp-rule
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  rule:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename filter to rule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git mv filter rule
+          python3 - <<'PY'
+          import pathlib
+          for name in ['rule/README.md', 'README.md']:
+              p = pathlib.Path(name)
+              if not p.exists():
+                  continue
+              text = p.read_text(encoding='utf-8', errors='surrogateescape')
+              orig = text
+              text = text.replace('quanx-rule/main/filter/', 'quanx-rule/main/rule/')
+              text = text.replace('filter%2F', 'rule%2F')
+              text = text.replace('filter%2f', 'rule%2f')
+              text = text.replace('(filter/README.md)', '(rule/README.md)')
+              text = text.replace('`filter/split/', '`rule/split/')
+              text = text.replace('`filter/README.md`', '`rule/README.md`')
+              text = text.replace('`filter/`', '`rule/`')
+              if text != orig:
+                  p.write_text(text, encoding='utf-8', errors='surrogateescape')
+                  print('updated', name)
+          PY
+          git add -A
+          git rm --ignore-unmatch .github/workflows/tmp-rule.yml
+          git commit -m "filter 文件夹改名为 rule，索引链接同步更新"
+          git push
