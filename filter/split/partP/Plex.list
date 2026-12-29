@@ -1,6 +1,0 @@
-# Plex媒体服务器
-# Plex媒体服务器相关域名与服务，导入时自选策略，一般选直连，共4条
-host-suffix,plex.com,proxy
-host-suffix,plex.services,proxy
-host-suffix,plex.tv,proxy
-host-suffix,plexapp.com,proxy

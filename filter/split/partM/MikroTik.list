@@ -1,6 +1,0 @@
-# MikroTik路由
-# MikroTik路由相关域名与服务，导入时自选策略，一般选直连，共4条
-host-suffix,mikrotik.com,proxy
-host-suffix,mt.lv,proxy
-host-suffix,mynetname.net,proxy
-host-suffix,routerboard.com,proxy

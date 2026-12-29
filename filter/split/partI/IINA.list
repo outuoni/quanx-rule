@@ -1,3 +1,0 @@
-# IINA播放器
-# IINA播放器相关域名与服务，导入时自选策略，一般选直连，共1条
-host-suffix,iina.io,proxy

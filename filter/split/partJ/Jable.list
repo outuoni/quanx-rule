@@ -1,5 +1,0 @@
-# 成人视频站（Jable）
-# 成人视频站（Jable）相关域名与服务，导入时自选策略，一般选代理，共3条
-host-suffix,cdnlab.live,proxy
-host-suffix,jable.tv,proxy
-host-suffix,mushroomtrack.com,proxy

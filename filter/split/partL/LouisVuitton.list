@@ -1,5 +1,0 @@
-# 路易威登
-# 路易威登相关域名与服务，导入时自选策略，一般选直连，共3条
-host-suffix,louisvuitton.cn,proxy
-host-suffix,louisvuitton.com,proxy
-host-suffix,lvcampaign.com,proxy

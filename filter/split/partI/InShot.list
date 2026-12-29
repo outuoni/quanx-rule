@@ -1,5 +1,0 @@
-# InShot编辑
-# InShot编辑相关域名与服务，导入时自选策略，一般选直连，共3条
-host-suffix,inshot.cc,proxy
-host-suffix,inshot.com,proxy
-host-suffix,inshotapp.com,proxy

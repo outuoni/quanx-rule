@@ -1,8 +1,0 @@
-# Lumion渲染
-# Lumion渲染相关域名与服务，导入时自选策略，一般选直连，共6条
-host-suffix,lumion-la.com,proxy
-host-suffix,lumion.com,proxy
-host-suffix,lumion3d.com.my,proxy
-host-suffix,lumion3d.net,proxy
-host-suffix,lumiontech.net,proxy
-host-suffix,mylumion.com,proxy

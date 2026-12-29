@@ -1,6 +1,0 @@
-# 帝国理工
-# 帝国理工相关域名与服务，导入时自选策略，一般选直连，共4条
-host,imperial.insendi.com,proxy
-host-suffix,ic.ac.uk,proxy
-host-suffix,imperial.ac.uk,proxy
-host-suffix,imperialbusiness.school,proxy

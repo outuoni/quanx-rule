@@ -1,8 +1,0 @@
-# 香港有线电视（ICable）
-# 香港有线电视（ICable）相关域名与服务，导入时自选策略，一般选代理，共6条
-host-suffix,cabletv.com.hk,proxy
-host-suffix,fantv.hk,proxy
-host-suffix,hkopentv.com,proxy
-host-suffix,hoy.tv,proxy
-host-suffix,i-cable.com,proxy
-host-suffix,i-cablecomm.com,proxy
