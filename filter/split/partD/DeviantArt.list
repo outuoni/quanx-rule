@@ -1,5 +1,0 @@
-# 艺术社区（DeviantArt）
-# 艺术社区（DeviantArt）相关域名与服务，导入时自选策略，一般选代理，共3条
-host-suffix,da-files.com,proxy
-host-suffix,deviantart.com,proxy
-host-suffix,deviantart.net,proxy

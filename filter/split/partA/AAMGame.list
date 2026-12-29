@@ -1,7 +1,0 @@
-# AAMGame游戏平台
-# AAMGame游戏平台相关域名与服务，导入时自选策略，一般选代理，共5条
-host-suffix,aamgame.com,proxy
-host-suffix,aamgame.mobi,proxy
-host-suffix,aamgame.net,proxy
-host-suffix,aamsmart.com,proxy
-host-suffix,singworld.net,proxy

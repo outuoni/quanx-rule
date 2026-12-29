@@ -1,5 +1,0 @@
-# Bisq交易所
-# Bisq交易所相关域名与服务，导入时自选策略，一般选直连，共3条
-host-suffix,bisq.io,proxy
-host-suffix,bisq.network,proxy
-host-suffix,bitsquare.io,proxy

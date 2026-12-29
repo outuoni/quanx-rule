@@ -1,5 +1,0 @@
-# Flutter跨平台框架
-# Flutter跨平台框架相关域名与服务，导入时自选策略，一般选代理，共3条
-host-suffix,flutter.dev,proxy
-host-suffix,flutterapp.com,proxy
-host-suffix,pub.dev,proxy
