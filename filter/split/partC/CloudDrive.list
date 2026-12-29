@@ -1,0 +1,31 @@
+# 常用云盘
+# 中国移动云盘、中国联通云盘、中国电信天翼云盘与魔盘、123云盘、阿里云盘、夸克网盘、百度网盘合集，导入时自选策略，一般选直连，共22条
+# 中国移动云盘
+host-suffix,yun.139.com,proxy
+host-suffix,caiyun.139.com,proxy
+host-suffix,cmecloud.cn,proxy
+# 中国联通云盘
+host-suffix,pan.wo.cn,proxy
+# 中国电信天翼云盘与魔盘
+host-suffix,cloud.189.cn,proxy
+host-suffix,mopan.sc.189.cn,proxy
+# 123云盘
+host-suffix,123pan.com,proxy
+host-suffix,123pan.cn,proxy
+host-suffix,123684.com,proxy
+host-suffix,123865.com,proxy
+host-suffix,123952.com,proxy
+host-suffix,123912.com,proxy
+# 阿里云盘
+host-suffix,alipan.com,proxy
+host-suffix,aliyundrive.cloud,proxy
+host-suffix,aliyundrive.com,proxy
+host-suffix,aliyundrive.net,proxy
+host-suffix,yunpan.aliyun.com,proxy
+# 夸克网盘
+host-suffix,quark.cn,proxy
+host-suffix,myquark.cn,proxy
+# 百度网盘
+host-suffix,pan.baidu.com,proxy
+host-suffix,yun.baidu.com,proxy
+host-suffix,pcs.baidu.com,proxy

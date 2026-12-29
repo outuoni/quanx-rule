@@ -1,0 +1,3 @@
+# DeepSeek
+# DeepSeek深度求索，导入时自选策略，一般选直连，共1条
+host-suffix,deepseek.com,proxy

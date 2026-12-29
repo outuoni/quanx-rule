@@ -1,0 +1,4 @@
+# 途虎养车
+# 途虎养车，导入时自选策略，一般选直连，共2条
+host-suffix,tuhu.cn,proxy
+host-suffix,tuhu.com,proxy

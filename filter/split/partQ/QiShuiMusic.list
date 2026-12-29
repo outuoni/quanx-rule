@@ -1,0 +1,4 @@
+# 汽水音乐
+# 汽水音乐，导入时自选策略，一般选直连，共2条
+host-suffix,qishui.com,proxy
+host-suffix,music.douyin.com,proxy

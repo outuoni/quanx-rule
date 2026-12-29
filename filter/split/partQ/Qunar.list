@@ -1,0 +1,4 @@
+# 去哪儿旅行
+# 去哪儿旅行，导入时自选策略，一般选直连，共2条
+host-suffix,qunar.com,proxy
+host-suffix,qunarzz.com,proxy
