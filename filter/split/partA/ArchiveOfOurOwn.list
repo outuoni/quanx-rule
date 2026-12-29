@@ -1,0 +1,6 @@
+# AO3同人作品存档
+# AO3同人作品存档相关域名与服务，导入时自选策略，一般选直连，共4条
+host-suffix,ao3.org,proxy
+host-suffix,archiveofourown.com,proxy
+host-suffix,archiveofourown.net,proxy
+host-suffix,archiveofourown.org,proxy

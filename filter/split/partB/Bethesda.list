@@ -1,0 +1,8 @@
+# Bethesda游戏
+# Bethesda游戏相关域名与服务，导入时自选策略，一般选直连，共6条
+host-suffix,beth.games,proxy
+host-suffix,bethesda.net,proxy
+host-suffix,bethesdagamestudios.com,proxy
+host-suffix,bethsoft.com,proxy
+host-suffix,doom.com,proxy
+host-suffix,elderscrolls.com,proxy

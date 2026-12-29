@@ -1,0 +1,17 @@
+# Android 应用下载
+# Android 应用下载相关域名与服务，导入时自选策略，一般选直连，共15条
+host,apkmirror.disqus.com,proxy
+host-suffix,apkcombo.com,proxy
+host-suffix,apkmirror.com,proxy
+host-suffix,apkpure.com,proxy
+host-suffix,apkpure.net,proxy
+host-suffix,apkpures.xyz,proxy
+host-suffix,cdnpure.com,proxy
+host-suffix,f-dro1d.org,proxy
+host-suffix,f-droid.com,proxy
+host-suffix,f-droid.org,proxy
+host-suffix,fdroid.org,proxy
+host-suffix,pureapk.com,proxy
+host-suffix,uptodown.com,proxy
+host-suffix,utdstc.com,proxy
+host-suffix,winudf.com,proxy

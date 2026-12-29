@@ -1,0 +1,4 @@
+# Cloudflare IPFS网关（CloudflareIPFS）
+# Cloudflare IPFS网关（CloudflareIPFS）相关域名与服务，导入时自选策略，一般选代理，共2条
+host-suffix,cf-ipfs.com,proxy
+host-suffix,cloudflare-ipfs.com,proxy

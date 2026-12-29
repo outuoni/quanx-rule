@@ -1,0 +1,9 @@
+# Gismeteo天气
+# Gismeteo天气相关域名与服务，导入时自选策略，一般选直连，共7条
+host-suffix,gismeteo.by,proxy
+host-suffix,gismeteo.com,proxy
+host-suffix,gismeteo.net,proxy
+host-suffix,gismeteo.ru,proxy
+host-suffix,gismeteo.st,proxy
+host-suffix,meteofor.com,proxy
+host-suffix,meteofor.st,proxy

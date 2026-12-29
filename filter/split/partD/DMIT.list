@@ -1,0 +1,4 @@
+# DMIT云服务器
+# DMIT云服务器相关域名与服务，导入时自选策略，一般选直连，共2条
+host-suffix,dmit.io,proxy
+host-suffix,dmit.sh,proxy

@@ -1,0 +1,3 @@
+# FastStone看图
+# FastStone看图相关域名与服务，导入时自选策略，一般选直连，共1条
+host-suffix,faststone.org,proxy

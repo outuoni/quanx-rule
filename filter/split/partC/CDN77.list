@@ -1,0 +1,4 @@
+# CDN服务（CDN77）
+# CDN服务（CDN77）相关域名与服务，导入时自选策略，一般选代理，共2条
+host-suffix,cdn77.com,proxy
+host-suffix,cdn77.org,proxy

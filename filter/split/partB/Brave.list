@@ -1,0 +1,8 @@
+# Brave 浏览器
+# Brave 浏览器相关域名与服务，导入时自选策略，一般选直连，共6条
+host-suffix,braventures.com,proxy
+host-suffix,braveux.com,proxy
+host-suffix,compass.is,proxy
+host-suffix,fightforux.com,proxy
+host-suffix,forthebadge.com,proxy
+host-suffix,stockagainstphotography.com,proxy

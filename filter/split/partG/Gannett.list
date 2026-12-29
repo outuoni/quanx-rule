@@ -1,0 +1,7 @@
+# Gannett传媒
+# Gannett传媒相关域名与服务，导入时自选策略，一般选直连，共5条
+host-suffix,gannett-cdn.com,proxy
+host-suffix,gannett.com,proxy
+host-suffix,gannettdigital.com,proxy
+host-suffix,usatoday.com,proxy
+host-suffix,usatodaynetworkservice.com,proxy

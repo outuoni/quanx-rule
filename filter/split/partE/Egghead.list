@@ -1,0 +1,3 @@
+# Egghead编程教程
+# Egghead编程教程相关域名与服务，导入时自选策略，一般选直连，共1条
+host-suffix,egghead.io,proxy

@@ -1,0 +1,4 @@
+# Fastlane自动化发布
+# Fastlane自动化发布相关域名与服务，导入时自选策略，一般选直连，共2条
+host-suffix,fastlane.ci,proxy
+host-suffix,fastlane.tools,proxy

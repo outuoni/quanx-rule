@@ -1,0 +1,17 @@
+# 亚马逊Q（amazon-q）
+# 亚马逊Q（amazon-q）相关域名与服务，导入时自选策略，一般选代理，共15条
+host,aws-language-servers.us-east-1.amazonaws.com,proxy
+host,aws-toolkit-language-servers.amazonaws.com,proxy
+host,client-telemetry.us-east-1.amazonaws.com,proxy
+host,codewhisperer.us-east-1.amazonaws.com,proxy
+host,cognito-identity.us-east-1.amazonaws.com,proxy
+host,idetoolkits-hostedfiles.amazonaws.com,proxy
+host,idetoolkits.amazonwebservices.com,proxy
+host,q-developer-integration.us-east-1.api.aws,proxy
+host-suffix,aws.dev,proxy
+host-suffix,awsapps.com,proxy
+host-suffix,awsstatic.com,proxy
+host-suffix,console.aws.a2z.com,proxy
+host-suffix,q.eu-central-1.amazonaws.com,proxy
+host-suffix,q.us-east-1.amazonaws.com,proxy
+host-suffix,sso.amazonaws.com,proxy

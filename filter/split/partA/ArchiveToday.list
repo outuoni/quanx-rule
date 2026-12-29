@@ -1,0 +1,9 @@
+# Archive.today网页快照
+# Archive.today网页快照相关域名与服务，导入时自选策略，一般选直连，共7条
+host-suffix,archive.fo,proxy
+host-suffix,archive.is,proxy
+host-suffix,archive.li,proxy
+host-suffix,archive.md,proxy
+host-suffix,archive.ph,proxy
+host-suffix,archive.today,proxy
+host-suffix,archive.vn,proxy

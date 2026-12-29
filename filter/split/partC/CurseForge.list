@@ -1,0 +1,4 @@
+# CurseForge游戏模组
+# CurseForge游戏模组相关域名与服务，导入时自选策略，一般选直连，共2条
+host-suffix,curseforge.com,proxy
+host-suffix,forgecdn.net,proxy

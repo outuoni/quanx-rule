@@ -1,0 +1,7 @@
+# GoDaddy域名
+# GoDaddy域名相关域名与服务，导入时自选策略，一般选直连，共5条
+host-suffix,godaddy,proxy
+host-suffix,godaddy.com,proxy
+host-suffix,godaddy.net,proxy
+host-suffix,wsimg.com,proxy
+host-suffix,x.co,proxy
