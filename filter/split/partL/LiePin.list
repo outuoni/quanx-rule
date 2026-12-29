@@ -1,0 +1,5 @@
+# 猎聘
+# 猎聘招聘求职服务，导入时自选策略，一般选直连，共3条
+host-suffix,liepin.com,proxy
+host-suffix,lietou-static.com,proxy
+host-suffix,lietou.com,proxy

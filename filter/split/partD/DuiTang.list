@@ -1,0 +1,4 @@
+# 堆糖图片
+# 堆糖图片分享与生活社区，导入时自选策略，一般选直连，共2条
+host-suffix,dtstatic.com,proxy
+host-suffix,duitang.com,proxy

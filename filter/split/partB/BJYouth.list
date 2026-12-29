@@ -1,0 +1,6 @@
+# 北京青年报
+# 北京青年报新闻资讯，导入时自选策略，一般选直连，共4条
+host-suffix,bjyouth.gov.cn,proxy
+host-suffix,bjyouth.net,proxy
+host-suffix,sqqnh.cn,proxy
+host-suffix,sqqnh.org,proxy

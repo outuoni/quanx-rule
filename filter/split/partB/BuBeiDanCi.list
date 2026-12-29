@@ -1,0 +1,5 @@
+# 不背单词
+# 不背单词英语词汇学习，导入时自选策略，一般选直连，共3条
+host-suffix,bbdc.cn,proxy
+host-suffix,beingfine.cn,proxy
+host-suffix,learnywhere.cn,proxy

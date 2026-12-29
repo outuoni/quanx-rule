@@ -1,0 +1,9 @@
+# 腾讯AI
+# 腾讯AI大模型与智能服务，导入时自选策略，一般选直连，共7条
+host,api.hunyuan.cloud.tencent.com,proxy
+host,hunyuan.tencentcloudapi.com,proxy
+host,tokenhub-intl.tencentmaas.com,proxy
+host,tokenhub.tencentmaas.com,proxy
+host-suffix,hunyuan.tencent.com,proxy
+host-suffix,yuanbao.tencent.com,proxy
+host-suffix,yuanqi.tencent.com,proxy

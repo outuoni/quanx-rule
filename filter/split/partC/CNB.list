@@ -1,0 +1,4 @@
+# CNB代码托管
+# CNB云原生代码托管与开发服务，导入时自选策略，一般选直连，共2条
+host-suffix,cnb.cool,proxy
+host-suffix,cnb.space,proxy

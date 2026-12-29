@@ -1,0 +1,7 @@
+# 沪江教育
+# 沪江教育在线学习服务，导入时自选策略，一般选直连，共5条
+host-suffix,cctalk.com,proxy
+host-suffix,hjapi.com,proxy
+host-suffix,hjfile.cn,proxy
+host-suffix,hujiang.com,proxy
+host-suffix,yeshj.com,proxy

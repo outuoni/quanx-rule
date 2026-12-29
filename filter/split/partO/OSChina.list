@@ -1,0 +1,6 @@
+# 开源中国
+# 开源中国开发者社区与开源资讯，导入时自选策略，一般选直连，共4条
+host-suffix,gitee.com,proxy
+host-suffix,gitee.io,proxy
+host-suffix,giteeusercontent.com,proxy
+host-suffix,oschina.net,proxy

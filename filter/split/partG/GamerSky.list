@@ -1,0 +1,8 @@
+# 游民星空
+# 游民星空游戏资讯与下载，导入时自选策略，一般选直连，共6条
+host-suffix,click.gamersky.com,proxy
+host-suffix,gamersky.com,proxy
+host-suffix,ja.gamersky.com,proxy
+host-suffix,ja1.gamersky.com,proxy
+host-suffix,ja2.gamersky.com,proxy
+host-suffix,wmbd.gamersky.com,proxy

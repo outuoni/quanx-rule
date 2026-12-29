@@ -1,0 +1,6 @@
+# 搜狐视频
+# 搜狐视频影视播放服务，导入时自选策略，一般选直连，共4条
+host-suffix,itc.cn,proxy
+host-suffix,sohu.com,proxy
+host-suffix,sohu.com.cn,proxy
+host-suffix,sohucs.com,proxy

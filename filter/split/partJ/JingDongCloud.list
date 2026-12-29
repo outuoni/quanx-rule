@@ -1,0 +1,15 @@
+# 京东云
+# 京东云云计算服务，导入时自选策略，一般选直连，共13条
+ip-cidr,101.124.0.0/16,proxy
+ip-cidr,101.124.0.0/18,proxy
+ip-cidr,101.124.64.0/18,proxy
+ip-cidr,103.224.220.0/22,proxy
+ip-cidr,114.67.128.0/17,proxy
+ip-cidr,114.67.128.0/19,proxy
+ip-cidr,117.72.248.0/22,proxy
+ip6-cidr,2402:db40:1140::/48,proxy
+ip6-cidr,2402:db40:1::/48,proxy
+ip6-cidr,2402:db40::/33,proxy
+ip6-cidr,2402:dfc0:50::/44,proxy
+ip6-cidr,2402:dfc0::/44,proxy
+ip6-cidr,2403:1ec0:1200::/48,proxy

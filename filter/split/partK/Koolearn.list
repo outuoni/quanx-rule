@@ -1,0 +1,5 @@
+# 新东方在线
+# 新东方在线教育课程，导入时自选策略，一般选直连，共3条
+host-suffix,koocdn.com,proxy
+host-suffix,koolearn.com,proxy
+host-suffix,koopass.com,proxy

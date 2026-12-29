@@ -1,0 +1,5 @@
+# 魔搭
+# 魔搭ModelScope模型社区与AI开发，导入时自选策略，一般选直连，共3条
+host,api-inference.modelscope.ai,proxy
+host-suffix,modelscope.cn,proxy
+host-suffix,modelscope.com,proxy

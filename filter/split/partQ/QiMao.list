@@ -1,0 +1,8 @@
+# 七猫小说
+# 七猫小说免费阅读服务，导入时自选策略，一般选直连，共6条
+host-suffix,jiuyue919.com,proxy
+host-suffix,qimao.com,proxy
+host-suffix,qm989.com,proxy
+host-suffix,qmniu.com,proxy
+host-suffix,quehu.com,proxy
+host-suffix,wtzw.com,proxy

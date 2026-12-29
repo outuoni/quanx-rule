@@ -1,0 +1,5 @@
+# 德邦快递
+# 德邦快递物流寄递服务，导入时自选策略，一般选直连，共3条
+host-suffix,deppon.com,proxy
+host-suffix,deppon.com.cn,proxy
+host-suffix,dpma.cc,proxy

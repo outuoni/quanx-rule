@@ -1,0 +1,7 @@
+# 华风天气
+# 华风天气气象预报服务，导入时自选策略，一般选直连，共5条
+host-suffix,hf-aw.cn,proxy
+host-suffix,hf-aw.com,proxy
+host-suffix,huafeng-accuweather.cn,proxy
+host-suffix,huafengaw.com,proxy
+host-suffix,weathercn.com,proxy

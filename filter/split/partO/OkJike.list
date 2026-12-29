@@ -1,0 +1,7 @@
+# 即刻
+# 即刻社交平台的动态、话题与消息服务，导入时自选策略，一般选直连，共5条
+host-suffix,jike.city,proxy
+host-suffix,jikecdn.com,proxy
+host-suffix,okjike.com,proxy
+host-suffix,okjk.co,proxy
+host-suffix,ruguoapp.com,proxy

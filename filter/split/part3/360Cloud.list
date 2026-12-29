@@ -1,0 +1,32 @@
+# 360云
+# 360云计算与企业云服务，导入时自选策略，一般选直连，共30条
+ip-cidr,101.197.0.0/16,proxy
+ip-cidr,101.198.0.0/17,proxy
+ip-cidr,101.198.128.0/19,proxy
+ip-cidr,101.198.128.0/24,proxy
+ip-cidr,101.198.160.0/19,proxy
+ip-cidr,101.198.170.0/23,proxy
+ip-cidr,101.198.172.0/22,proxy
+ip-cidr,101.198.176.0/22,proxy
+ip-cidr,101.198.178.0/23,proxy
+ip-cidr,101.198.180.0/22,proxy
+ip-cidr,101.198.184.0/23,proxy
+ip-cidr,101.198.186.0/23,proxy
+ip-cidr,101.198.187.0/24,proxy
+ip-cidr,101.198.189.0/24,proxy
+ip-cidr,101.198.190.0/23,proxy
+ip-cidr,101.198.192.0/19,proxy
+ip-cidr,101.198.192.0/24,proxy
+ip-cidr,101.198.193.0/24,proxy
+ip-cidr,101.198.194.0/24,proxy
+ip-cidr,101.198.196.0/24,proxy
+ip-cidr,101.198.198.0/23,proxy
+ip-cidr,101.198.198.0/24,proxy
+ip-cidr,101.198.199.0/24,proxy
+ip-cidr,101.198.200.0/22,proxy
+ip-cidr,101.199.32.0/19,proxy
+ip-cidr,104.192.108.0/24,proxy
+ip-cidr,104.192.109.0/24,proxy
+ip-cidr,104.192.110.0/24,proxy
+ip6-cidr,2405:a900:ffee::/48,proxy
+ip6-cidr,2405:a900:fffe::/48,proxy

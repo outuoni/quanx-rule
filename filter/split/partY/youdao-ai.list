@@ -1,0 +1,8 @@
+# 有道ai
+# 网易有道AI翻译与智能学习服务，导入时自选策略，一般选直连，共6条
+host,ai.youdao.com,proxy
+host,openapi.youdao.com,proxy
+host,qanything.ai,proxy
+host,qanything.youdao.com,proxy
+host,tokenplan.youdao.com,proxy
+host,aicloud-fe.ydstatic.com,proxy

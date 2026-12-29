@@ -1,0 +1,5 @@
+# 腾讯英雄联盟手游
+# 腾讯英雄联盟手游游戏服务，导入时自选策略，一般选直连，共3条
+host-suffix,riotcdn.net,proxy
+host-suffix,riotgames.com,proxy
+host-suffix,wr.pvp.net,proxy

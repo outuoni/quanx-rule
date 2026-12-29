@@ -1,0 +1,7 @@
+# 和风天气
+# 和风天气气象数据服务，导入时自选策略，一般选直连，共5条
+host-suffix,hecdn.net,proxy
+host-suffix,heweather.net,proxy
+host-suffix,qweather.com,proxy
+host-suffix,qweather.net,proxy
+host-suffix,qweatherapi.com,proxy

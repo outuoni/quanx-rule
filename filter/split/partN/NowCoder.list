@@ -1,0 +1,6 @@
+# 牛客网
+# 牛客网求职刷题与面试服务，导入时自选策略，一般选直连，共4条
+host-suffix,newcoder.com,proxy
+host-suffix,nowcoder.com,proxy
+host-suffix,nowcoder.net,proxy
+host-suffix,nowcoder.org,proxy

@@ -1,0 +1,5 @@
+# 火山引擎AI
+# 火山引擎AI大模型与智能应用服务，导入时自选策略，一般选直连，共3条
+host,ark.cn-beijing.volces.com,proxy
+host-suffix,doubao.com,proxy
+host-suffix,doubao-dev.com,proxy

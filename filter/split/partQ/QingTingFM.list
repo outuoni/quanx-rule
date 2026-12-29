@@ -1,0 +1,11 @@
+# 蜻蜓FM
+# 蜻蜓FM电台、音频节目与播客，导入时自选策略，一般选直连，共9条
+host-suffix,ad-cdn.qingting.fm,proxy
+host-suffix,ad-cdn.qtfm.cn,proxy
+host-suffix,ad.qingting.fm,proxy
+host-suffix,ad.qtfm.cn,proxy
+host-suffix,adlaunch.qingting.fm,proxy
+host-suffix,adlaunch.qtfm.cn,proxy
+host-suffix,qingting.fm,proxy
+host-suffix,qingtingfm.com,proxy
+host-suffix,qtfm.cn,proxy

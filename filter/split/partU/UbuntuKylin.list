@@ -1,0 +1,4 @@
+# 优麒麟
+# 优麒麟国产操作系统与软件源，导入时自选策略，一般选直连，共2条
+host-suffix,openkylin.top,proxy
+host-suffix,ubuntukylin.com,proxy

@@ -1,0 +1,10 @@
+# 海康威视
+# 海康威视安防监控设备与云服务，导入时自选策略，一般选直连，共8条
+host-suffix,eziot.com,proxy
+host-suffix,ezviz.com,proxy
+host-suffix,hik-cloud.com,proxy
+host-suffix,hik-express.com,proxy
+host-suffix,hikiot.com,proxy
+host-suffix,hikmall.com,proxy
+host-suffix,hikvision.com,proxy
+host-suffix,ys7.com,proxy

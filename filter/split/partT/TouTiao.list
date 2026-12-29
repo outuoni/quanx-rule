@@ -1,0 +1,7 @@
+# 今日头条
+# 今日头条新闻资讯与内容推荐，导入时自选策略，一般选直连，共5条
+host-suffix,toutiaoapi.com,proxy
+host-suffix,toutiaoimg.com,proxy
+host-suffix,toutiaostatic.com,proxy
+host-suffix,toutiaovod.com,proxy
+host-keyword,toutiao,proxy

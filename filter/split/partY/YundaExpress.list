@@ -1,0 +1,11 @@
+# 韵达快递
+# 韵达快递寄件、查件与物流服务，导入时自选策略，一般选直连，共9条
+host-suffix,udalogistic.cn,proxy
+host-suffix,udalogistic.com,proxy
+host-suffix,ydsys.cn,proxy
+host-suffix,yunda56.com,proxy
+host-suffix,yundaex.cn,proxy
+host-suffix,yundaex.com,proxy
+host-suffix,yundalog.com,proxy
+host-suffix,yundaltl.com,proxy
+host-suffix,yundasys.com,proxy

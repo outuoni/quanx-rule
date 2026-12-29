@@ -1,0 +1,8 @@
+# 华数传媒
+# 华数传媒电视与新媒体服务，导入时自选策略，一般选直连，共6条
+host-suffix,aichongzoo.cn,proxy
+host-suffix,hzdtv.tv,proxy
+host-suffix,hzman.net,proxy
+host-suffix,wasu.cn,proxy
+host-suffix,wasu.tv,proxy
+host-suffix,wasumedia.cn,proxy

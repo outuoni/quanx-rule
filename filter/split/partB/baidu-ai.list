@@ -1,0 +1,6 @@
+# 百度文心
+# 百度文心大模型与智能服务，导入时自选策略，一般选直连，共4条
+host,ernie.baidu.com,proxy
+host,qianfan.baidubce.com,proxy
+host,wenxin.baidu.com,proxy
+host,yiyan.baidu.com,proxy

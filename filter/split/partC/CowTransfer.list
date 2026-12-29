@@ -1,0 +1,5 @@
+# 奶牛快传
+# 奶牛快传文件传输服务，导入时自选策略，一般选直连，共3条
+host-suffix,c-t.work,proxy
+host-suffix,cowcs.com,proxy
+host-suffix,cowtransfer.com,proxy

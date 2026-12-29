@@ -1,0 +1,8 @@
+# 彩云天气
+# 彩云天气气象预报服务，导入时自选策略，一般选直连，共6条
+host-suffix,caiyunai.com,proxy
+host-suffix,caiyunapp.com,proxy
+host-suffix,caiyuncdn.com,proxy
+host-suffix,colorfulclouds.com,proxy
+host-suffix,colorfulclouds.net,proxy
+host-suffix,xiaomengai.com,proxy

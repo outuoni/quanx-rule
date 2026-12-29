@@ -1,0 +1,7 @@
+# 智谱AI
+# 智谱AI大模型与清言智能助手，导入时自选策略，一般选直连，共5条
+host-suffix,bigmodel.cn,proxy
+host-suffix,chatglm.cn,proxy
+host-suffix,z.ai,proxy
+host-suffix,zhipuai.cn,proxy
+host-suffix,zhipucn.com,proxy

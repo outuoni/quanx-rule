@@ -1,0 +1,4 @@
+# 夸克
+# 夸克浏览器、搜索与夸克网盘，导入时自选策略，一般选直连，共2条
+host-suffix,myquark.cn,proxy
+host-suffix,quark.cn,proxy

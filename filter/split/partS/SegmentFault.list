@@ -1,0 +1,4 @@
+# 思否开发者社区
+# 思否开发者问答与技术社区，导入时自选策略，一般选直连，共2条
+host-suffix,segmentfault.com,proxy
+host-suffix,sifou.com,proxy

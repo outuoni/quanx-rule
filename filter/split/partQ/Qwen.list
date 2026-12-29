@@ -1,0 +1,20 @@
+# 千问
+# 阿里千问大模型对话服务，导入时自选策略，一般选直连，共18条
+host,bailian.console.aliyun.com,proxy
+host,dashscope-intl.aliyuncs.com,proxy
+host,dashscope.aliyuncs.com,proxy
+host,qodercn-jb.oss-cn-hangzhou.aliyuncs.com,proxy
+host,token-plan.ap-southeast-1.maas.aliyuncs.com,proxy
+host,token-plan.cn-beijing.maas.aliyuncs.com,proxy
+host,token-plan.maas.qianwenaiapi.com,proxy
+host,token-plan.maas.qwencloudapi.com,proxy
+host-suffix,qianwen.aliyun.com,proxy
+host-suffix,qianwen.com,proxy
+host-suffix,qianwenai.com,proxy
+host-suffix,qoder.cn,proxy
+host-suffix,qoder.com.cn,proxy
+host-suffix,qwen.ai,proxy
+host-suffix,qwen.com,proxy
+host-suffix,qwenlm.ai,proxy
+host-suffix,tongyi.aliyun.com,proxy
+host-suffix,tongyi.com,proxy

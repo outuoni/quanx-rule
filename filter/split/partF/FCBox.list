@@ -1,0 +1,4 @@
+# 菜鸟丰巢
+# 菜鸟与丰巢快递柜寄取件服务，导入时自选策略，一般选直连，共2条
+host-suffix,fcbox.com,proxy
+host-suffix,fcboxmall.com,proxy

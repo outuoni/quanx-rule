@@ -1,0 +1,5 @@
+# 马蜂窝
+# 马蜂窝旅游攻略、酒店与出行服务，导入时自选策略，一般选直连，共3条
+host-suffix,mafengwo.cn,proxy
+host-suffix,mafengwo.com,proxy
+host-suffix,mafengwo.net,proxy

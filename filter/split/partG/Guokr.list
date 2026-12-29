@@ -1,0 +1,4 @@
+# 果壳
+# 果壳科学知识与科普社区，导入时自选策略，一般选直连，共2条
+host-suffix,guokr.com,proxy
+host-suffix,guokr.net,proxy

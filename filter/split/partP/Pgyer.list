@@ -1,0 +1,5 @@
+# 蒲公英内测
+# 蒲公英应用内测分发服务，导入时自选策略，一般选直连，共3条
+host-suffix,frontjs.com,proxy
+host-suffix,pgyer.com,proxy
+host-suffix,tracup.com,proxy

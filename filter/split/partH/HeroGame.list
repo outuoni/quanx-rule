@@ -1,0 +1,7 @@
+# 英雄互娱
+# 英雄互娱游戏发行与游戏服务，导入时自选策略，一般选直连，共5条
+host-suffix,hero.com,proxy
+host-suffix,heroesports.com,proxy
+host-suffix,herogame.com,proxy
+host-suffix,shyxhy.com,proxy
+host-suffix,yingxiong.com,proxy

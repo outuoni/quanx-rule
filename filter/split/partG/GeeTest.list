@@ -1,0 +1,4 @@
+# 极验验证
+# 极验行为验证与人机校验，导入时自选策略，一般选直连，共2条
+host,geetest.datasink.sensorsdata.cn,proxy
+host-suffix,geetest.com,proxy

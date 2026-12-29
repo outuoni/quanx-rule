@@ -1,0 +1,8 @@
+# QQ音乐
+# QQ音乐在线听歌、歌单与音乐服务，导入时自选策略，一般选直连，共6条
+host,aqqmusic.tc.qq.com,proxy
+host-suffix,music.qq.com,proxy
+host-suffix,music.tc.qq.com,proxy
+host-suffix,qqmusic.qq.com,proxy
+host-suffix,tencentmusic.com,proxy
+host-suffix,y.qq.com,proxy

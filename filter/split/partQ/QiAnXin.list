@@ -1,0 +1,9 @@
+# 奇安信
+# 奇安信网络安全服务，导入时自选策略，一般选直连，共7条
+host-suffix,95015.com,proxy
+host-suffix,ceati.org.cn,proxy
+host-suffix,datacon.org.cn,proxy
+host-suffix,qianxin.com,proxy
+host-suffix,qianxincdn.com,proxy
+host-suffix,seclab.online,proxy
+host-suffix,tianshucup.com,proxy

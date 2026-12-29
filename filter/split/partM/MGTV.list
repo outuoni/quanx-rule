@@ -1,0 +1,5 @@
+# 芒果TV
+# 芒果TV综艺、电视剧与视频播放，导入时自选策略，一般选直连，共3条
+host-suffix,hitv.com,proxy
+host-suffix,hunantv.com,proxy
+host-suffix,mgtv.com,proxy
