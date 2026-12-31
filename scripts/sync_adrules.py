@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sync adrules + AdGuardSDNSFilter from loon-rule into Quantumult X lists."""
+"""Sync adrules from loon-rule into a Quantumult X list."""
 import os
 import urllib.request
 
@@ -13,12 +13,6 @@ SOURCES = [
         "https://r.xuanj.workers.dev/loon-rule/main/rule/adrules.lsr",
         "rule/split/partA/adrules.list",
         "adrules",
-        50000,
-    ),
-    (
-        "https://r.xuanj.workers.dev/loon-rule/main/rule/AdGuardSDNSFilter.lsr",
-        "rule/split/partA/AdGuardSDNSFilter.list",
-        "AdGuardSDNSFilter",
         50000,
     ),
 ]
